@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "verified_at": "2026-12-03",
+  "policy": "严格分层管理，未知坐标保留null，不得为视觉完整而伪造地块位置。",
+  "future_projects": [
+    {
+      "building_id": "INNOVATION_CENTER",
+      "name": "创新创业与产业孵化中心（黎安国际科创港）",
+      "name_en": "Innovation & Industry Incubation Center (Li'an Tech Harbor)",
+      "zone": "future_projects",
+      "status": "under_construction",
+      "position": {
+        "x": 0.39976,
+        "y": 0.66577
+      },
+      "footprint": {
+        "width": 0.15271,
+        "height": 0.21948
+      },
+      "rotation": 57.0,
+      "wgs84": {
+        "lat": 18.396217,
+        "lon": 110.011648
+      },
+      "panorama_id": null,
+      "panorama_ids": [],
+      "asset_path": "buildings/future_projects/building_innovation_center.png",
+      "position_confidence": "high",
+      "visual_weight": "future_overlay",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "规划与在建中的产教融合科创孵化载体（黎安国际科创港及二期‘一捺’板块，含中新国际海南技术转移中心、数字游民基地等）。",
+      "scale_info": "一期核心区内OSM已标注黎安国际科创港地块（421×452m，720云航拍可见现代在建建筑群）；二期‘一捺’科创港总规划范围约248.8公顷。",
+      "adjacent_buildings": [
+        "COLLEGE_UESTC",
+        "COLLEGE_CUC",
+        "ASSEMBLY_HALL"
+      ],
+      "connected_roads": [
+        "博学大道",
+        "思源大道",
+        "明德大道"
+      ],
+      "source": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://www.study-hn.cn/parkSummaryInfo?code=parkIntroduction"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "MINZU_PRACTICE_CENTER",
+      "name": "中央民族大学中外合作办学教学实践中心",
+      "name_en": "Minzu University Sino-Foreign Teaching Practice Center",
+      "zone": "future_projects",
+      "status": "unverified",
+      "position": {
+        "x": null,
+        "y": null
+      },
+      "footprint": {
+        "width": null,
+        "height": null
+      },
+      "rotation": null,
+      "wgs84": {
+        "lat": null,
+        "lon": null
+      },
+      "panorama_id": null,
+      "panorama_ids": [],
+      "asset_path": "buildings/future_projects/building_minzu_practice_center.png",
+      "position_confidence": "unverified",
+      "visual_weight": "future_unlocated",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "中央民族大学中外合作办学教学实践中心专项建设项目（概念占位模型，实际建筑方案及精确落位待官方公布）。",
+      "scale_info": "公开网络检索未获取到经核实的独立地块边界、建筑面积与专项债批复细目，状态标记为 unverified，坐标保留 null。",
+      "adjacent_buildings": [],
+      "connected_roads": [],
+      "source": [
+        "公开检索核实（中央民族大学官网/海南省重点项目检索，暂缺独立工程坐标与规模批文）"
+      ],
+      "verified_at": null
+    },
+    {
+      "building_id": "FTZ_LEGAL_CENTER_01",
+      "name": "自贸港涉外商事法务与知识产权教学实践中心（一期）",
+      "name_en": "FTZ Foreign-Related Commercial Law & IP Practice Center (Phase 1)",
+      "zone": "future_projects",
+      "status": "under_construction",
+      "position": {
+        "x": null,
+        "y": null
+      },
+      "footprint": {
+        "width": null,
+        "height": null
+      },
+      "rotation": null,
+      "wgs84": {
+        "lat": null,
+        "lon": null
+      },
+      "panorama_id": null,
+      "panorama_ids": [],
+      "asset_path": "buildings/future_projects/building_ftz_legal_center_01.png",
+      "position_confidence": "unverified",
+      "visual_weight": "future_unlocated",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "服务海南自贸港涉外法治与知识产权实践教学的综合实训建筑群（一期工程，已开展监理等公开招标；精确地块坐标未公开，采用概念占位模型）。",
+      "scale_info": "已公开一期工程监理/全过程咨询招标信息；具体地块经纬度及一期独立用地/建筑面积数据待官方施工总图核实，坐标保留 null。",
+      "adjacent_buildings": [],
+      "connected_roads": [],
+      "source": [
+        "公开招投标信息核实（自贸港涉外商事法务与知识产权教学实践中心一期监理招标）"
+      ],
+      "verified_at": null
+    },
+    {
+      "building_id": "FTZ_LEGAL_CENTER_02",
+      "name": "自贸港涉外商事法务与知识产权教学实践中心（二期）",
+      "name_en": "FTZ Foreign-Related Commercial Law & IP Practice Center (Phase 2)",
+      "zone": "future_projects",
+      "status": "approved",
+      "position": {
+        "x": null,
+        "y": null
+      },
+      "footprint": {
+        "width": null,
+        "height": null
+      },
+      "rotation": null,
+      "wgs84": {
+        "lat": null,
+        "lon": null
+      },
+      "panorama_id": null,
+      "panorama_ids": [],
+      "asset_path": "buildings/future_projects/building_ftz_legal_center_02.png",
+      "position_confidence": "unverified",
+      "visual_weight": "future_unlocated",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "规划建设3栋教学与科研实验楼：4号楼（11F+B1，高51.4m，23,841.78㎡）、5号楼（4F，高20.8m，7,822.74㎡）、6号楼（5F+B1，9,134.17㎡），概念占位模型。",
+      "scale_info": "已核实规模：建设用地面积22,001.42㎡，总建筑面积48,054.38㎡（地上40,798.69㎡，地下7,255.69㎡），总投资约3.55亿元；精确地块坐标暂未公开，保留 null。",
+      "adjacent_buildings": [],
+      "connected_roads": [],
+      "source": [
+        "公开立项/批复信息核实（自贸港涉外商事法务与知识产权教学实践中心二期项目概况）"
+      ],
+      "verified_at": null
+    }
+  ]
+}

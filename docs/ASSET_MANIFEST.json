@@ -1,0 +1,966 @@
+{
+  "files": [
+    {
+      "path": "buildings\\dedicated_college\\building_college_bsu.png",
+      "bytes": 959994,
+      "sha256": "bca47f5d4eff0895923bfb009204cb528526fcdf69673d5224b40f43843b8bd6"
+    },
+    {
+      "path": "buildings\\dedicated_college\\building_college_bupt.png",
+      "bytes": 1050470,
+      "sha256": "f8bc462c7f3bf79520f38cbc034c44f98c402768f67e4b56b25c2237425ecdd8"
+    },
+    {
+      "path": "buildings\\dedicated_college\\building_college_cuc.png",
+      "bytes": 914507,
+      "sha256": "2c8f121293101ffc0f43caa147a39d3a927dfcf20eba1917dc75d50ba2a8757c"
+    },
+    {
+      "path": "buildings\\dedicated_college\\building_college_minzu.png",
+      "bytes": 987728,
+      "sha256": "5b87c7f01ad0fc8b7abc063ac6e751ebf4ed75ba107c5c1884190a25ff5c9a8e"
+    },
+    {
+      "path": "buildings\\dedicated_college\\building_college_uestc.png",
+      "bytes": 1110277,
+      "sha256": "77d642d9287e94c714d89f322f9e01bf163f5a397e6ce6599d2dade5e7d55169"
+    },
+    {
+      "path": "buildings\\future_projects\\building_ftz_legal_center_01.png",
+      "bytes": 329316,
+      "sha256": "66e0a8094d48f44c49e138f753e08add6789e74b7de361bbca0f70fb905080e1"
+    },
+    {
+      "path": "buildings\\future_projects\\building_ftz_legal_center_02.png",
+      "bytes": 431962,
+      "sha256": "a43e657815927db7925a5e53d417a8ea95d0385e0f286cd8578c88d49407fd03"
+    },
+    {
+      "path": "buildings\\future_projects\\building_innovation_center.png",
+      "bytes": 337913,
+      "sha256": "a722300f0bc33b847337c5aa8d92613653443178a7358f377362467ba43979c6"
+    },
+    {
+      "path": "buildings\\future_projects\\building_minzu_practice_center.png",
+      "bytes": 313131,
+      "sha256": "84567f93641233d7ef45a7e27ebafca841efd7266849d38a3c485dfd1a94416c"
+    },
+    {
+      "path": "buildings\\shared_academic\\building_assembly_hall.png",
+      "bytes": 1108000,
+      "sha256": "451c0b4fe22eca77d4b911a1cf1240126e43c8d51e9975dd993861edc7fe8361"
+    },
+    {
+      "path": "buildings\\shared_academic\\building_canteen_01.png",
+      "bytes": 827214,
+      "sha256": "f6392db414b0b2f130b1e4150a8fed8d5ec6ab18abc2a1bb7b5e0afdc308c5df"
+    },
+    {
+      "path": "buildings\\shared_academic\\building_coastal_stadium.png",
+      "bytes": 836501,
+      "sha256": "edbdee384b14edd01e912fb1a3ffe7458ed52da333e7d107ddb64892fde869ce"
+    },
+    {
+      "path": "buildings\\shared_academic\\building_lab_building.png",
+      "bytes": 521846,
+      "sha256": "c9fee42f469461422c1a0dad4804b41f47b3419b7c1704ff9cb9291a035653d0"
+    },
+    {
+      "path": "buildings\\shared_academic\\building_library.png",
+      "bytes": 1005817,
+      "sha256": "582efbbc9296ec0f30399db2a68734bf3a77b7005e06e1cc4007a44229a10b50"
+    },
+    {
+      "path": "buildings\\shared_academic\\building_sports_center.png",
+      "bytes": 893442,
+      "sha256": "59af6bf13cecfb6245b162fc0e8a65ef9ec1f0fab29c376b21d1f52c878a5ae2"
+    },
+    {
+      "path": "buildings\\shared_academic\\building_teaching_building.png",
+      "bytes": 944081,
+      "sha256": "5e3c176cf3c8f88d7074fa33f102765a6f4cf2c6a0b9395f33d6a7dffa0f09f6"
+    },
+    {
+      "path": "buildings\\shared_living\\building_student_living_01.png",
+      "bytes": 634916,
+      "sha256": "9cf5b0a9179accabe688e8c1c95ed7eabde5d7216f7e6d77c875657072ed0dc0"
+    },
+    {
+      "path": "buildings\\shared_living\\building_student_living_02.png",
+      "bytes": 558940,
+      "sha256": "132b4125e1f2a49c997d0e4cef17b5a1cead72bcfd25ad3090993d124fb6d1fc"
+    },
+    {
+      "path": "buildings\\shared_living\\building_teacher_apartment.png",
+      "bytes": 464086,
+      "sha256": "62c5d636e18a1650460966bdf6914a065cddf4e51d50910ad0566298cb4f7534"
+    },
+    {
+      "path": "data\\buildings.json",
+      "bytes": 31088,
+      "sha256": "191022ab8f896c19d2fe27523216ffd626f2cb6fad6e9ed9f991ecc3b1e941c2"
+    },
+    {
+      "path": "data\\future_projects.json",
+      "bytes": 6423,
+      "sha256": "b0943fcbd98593853778544158fc4d69b0a6b8a8aa226b6529e2cee1b4c8d1b2"
+    },
+    {
+      "path": "data\\panoramas.json",
+      "bytes": 13686,
+      "sha256": "dc4e68e85732777f7e9a1f634d9bbaef32e74be321b3b900ca45a7036b404a26"
+    },
+    {
+      "path": "data\\roads.json",
+      "bytes": 91432,
+      "sha256": "246ea36b84334a12dda700891fd882debd7080a74acfaf5daaf36aee7d770646"
+    },
+    {
+      "path": "data\\spatial_relations.json",
+      "bytes": 19815,
+      "sha256": "5a859c751903abb80668affab0eb516dc4346e3d47b01b9e5960e76a05f805a8"
+    },
+    {
+      "path": "data\\zones.json",
+      "bytes": 4233,
+      "sha256": "6dc552bf9c4cfc7084d4083a9fde347a20ac02c7aee065ec8cd844b50e2a3d66"
+    },
+    {
+      "path": "documentation\\asset_catalog.md",
+      "bytes": 9932,
+      "sha256": "4f25d2f894b09c852ad50e86570df973386d2c1eed218345600453f191c5bfed"
+    },
+    {
+      "path": "documentation\\deployment_guide.md",
+      "bytes": 5591,
+      "sha256": "d5aafb729550920a1c43d6631831760a99c66a3076e9803572a7f667b1fc0e9c"
+    },
+    {
+      "path": "documentation\\source_verification_report.md",
+      "bytes": 4965,
+      "sha256": "0dd1e20a6476bcf2e0357cf5867c11e2de6a8baa22e980eb563cbc4ccddeb050"
+    },
+    {
+      "path": "documentation\\spatial_position_notes.md",
+      "bytes": 7905,
+      "sha256": "75a9c42c5d46bc887b90becc2e3cf8701d7b91702c20f3203eddea982d19ec99"
+    },
+    {
+      "path": "documentation\\visual_style_guide.md",
+      "bytes": 4531,
+      "sha256": "8e775f0df725c4bd7be6578737219c1007dc4f4601ba06e009e29e62148054c1"
+    },
+    {
+      "path": "environment\\public_spaces\\facility_bus_water_pier.png",
+      "bytes": 118413,
+      "sha256": "8a166db1fa2f3c21f180ac3a9907b2fb356a3fbc41575a7b84414fc5d525ff2b"
+    },
+    {
+      "path": "environment\\public_spaces\\space_campus_entrance.png",
+      "bytes": 180464,
+      "sha256": "606d56170eac2f56d3b436d09b8e83ff62f26110db756a02ddaa274bc8e5c86a"
+    },
+    {
+      "path": "environment\\public_spaces\\space_central_plaza.png",
+      "bytes": 171096,
+      "sha256": "5bb85ceb9f59f8bcfd21db815720e0bc7102211e2c73666530403d4cf4f6dd45"
+    },
+    {
+      "path": "environment\\public_spaces\\space_leisure_park.png",
+      "bytes": 117555,
+      "sha256": "77de230ec246de5e8adef53130928253d52c8d7e79a7ed6de14d6207107fa0b8"
+    },
+    {
+      "path": "environment\\public_spaces\\space_parking_area.png",
+      "bytes": 141841,
+      "sha256": "e9e1487ae26750750cca5651248948534a08f29470d5b9ce92c2d3deb97f5752"
+    },
+    {
+      "path": "environment\\roads\\road_intersection_node.png",
+      "bytes": 178990,
+      "sha256": "95a04b85317d2c265c15f179d460a884929b87b67826d5e1f81df9bc9cf05a68"
+    },
+    {
+      "path": "environment\\roads\\road_main_avenue.png",
+      "bytes": 207134,
+      "sha256": "9146c249022065be7cbc299c5e46f5241a27bacdef04b30fc395bd9ba18b60f2"
+    },
+    {
+      "path": "environment\\roads\\road_pedestrian_greenway.png",
+      "bytes": 130535,
+      "sha256": "5f6c4430e701d351ebb048cd122c75d6f821a9919faafb92a140fe6601a7e55b"
+    },
+    {
+      "path": "environment\\roads\\road_secondary.png",
+      "bytes": 133671,
+      "sha256": "b2796a76329ff9110d86786493910fa7cd905d58661be59bb4f9bc29385d7fe9"
+    },
+    {
+      "path": "environment\\terrain\\terrain_tropical_hills.png",
+      "bytes": 10398,
+      "sha256": "1f12e4133486f6a1aff76724bf2499f3a031a5b72174c751ef2e555f997cf964"
+    },
+    {
+      "path": "environment\\vegetation\\veg_coconut_palms.png",
+      "bytes": 170871,
+      "sha256": "ad74e0ddc7c9ec2e0dd89a27bb3a7655a82e6250b86ce61cc3120493a52be7c9"
+    },
+    {
+      "path": "environment\\vegetation\\veg_flowerbed.png",
+      "bytes": 269690,
+      "sha256": "9a09eccb368ea407dc91727bc04f89dfe056b1a6b363230b60223927c67b66b8"
+    },
+    {
+      "path": "environment\\vegetation\\veg_lawn_patch.png",
+      "bytes": 92561,
+      "sha256": "ca445c05c028955b2ba492f4a9d31aba79ddb0849eca627f29b73251531dc7d0"
+    },
+    {
+      "path": "environment\\vegetation\\veg_tropical_trees.png",
+      "bytes": 257257,
+      "sha256": "79d722663e6c78dc1def29d6c887289d114a20b832dcb7cea2516cb351589077"
+    },
+    {
+      "path": "environment\\water\\water_coastline_beach.png",
+      "bytes": 122101,
+      "sha256": "ef6872d19441202ed0a76678f12f73c0fdedfc3a7483a40c9be6b0d65dc074fc"
+    },
+    {
+      "path": "environment\\water\\water_lagoon_surface.png",
+      "bytes": 76327,
+      "sha256": "07a66ee7baf786ca24d8fbe0a46178c2c3931c4d20189d941ce89911b0b0f4ad"
+    },
+    {
+      "path": "map\\map_base.png",
+      "bytes": 506007,
+      "sha256": "9a1154153c39d7e6ceaf2ec542d71bacb347d6a4ba71ba131014f400f626753e"
+    },
+    {
+      "path": "map\\map_final.png",
+      "bytes": 2257048,
+      "sha256": "676bcb70c41247b5c9d925615733b0bc9db865e7a5692f73c6b7537808d939ee"
+    },
+    {
+      "path": "map\\map_layers\\layer_buildings_existing.png",
+      "bytes": 1747072,
+      "sha256": "e418771aa5081b238c06bedc3d461df9acefd23d913c12bdaaa4dcad6664cc73"
+    },
+    {
+      "path": "map\\map_layers\\layer_future_projects.png",
+      "bytes": 102965,
+      "sha256": "ddea44ad8dd38831179363863cda866688af64a7c274fdfd3f43379eefb02938"
+    },
+    {
+      "path": "map\\map_layers\\layer_labels.png",
+      "bytes": 325709,
+      "sha256": "07298721fbc3eb7e772b8c41527320f76d4b3ef1f3e1546666eb127a95c56003"
+    },
+    {
+      "path": "map\\map_layers\\layer_legend.png",
+      "bytes": 136229,
+      "sha256": "455cfeadd2271c0e07ecb83a4cf5a20fb5ab103df6a3d73b9a68625422516f4f"
+    },
+    {
+      "path": "map\\map_layers\\layer_roads.png",
+      "bytes": 216995,
+      "sha256": "cca23fe772a93ab85e1a45876337609df077c80ec18ce74d12316bce7f8cc8ae"
+    },
+    {
+      "path": "map\\map_layers\\layer_terrain_water.png",
+      "bytes": 556663,
+      "sha256": "15aa3ef7f5c3c10a159dc5af65a3109151b2dc7f7f4e9c8c4641d1a4bb6c2cf7"
+    },
+    {
+      "path": "map\\map_preview.png",
+      "bytes": 1427456,
+      "sha256": "691d8abf759d68e77bac8e6160f094ef700df7e9c579eb4bbaf79b84ff4a4e7a"
+    },
+    {
+      "path": "map\\map_without_labels.png",
+      "bytes": 1943076,
+      "sha256": "f1fb5344b177bf5eac0fb01aca57ab7cfb7a515e5dfe59faaf1f87139e32127d"
+    },
+    {
+      "path": "references\\720yun_screenshots\\01_aerial_overview.png",
+      "bytes": 1310200,
+      "sha256": "376db37694b278b2792b90cca0e8db60dcda2c3c65f53ee20cb3b1ccd8531f9e"
+    },
+    {
+      "path": "references\\720yun_screenshots\\02_library_exterior.png",
+      "bytes": 1265980,
+      "sha256": "e5a778cdf2ec3414a3be26dccfede646dac74b8b8e41bbc65a7fa1788380b024"
+    },
+    {
+      "path": "references\\720yun_screenshots\\03_library_gate.png",
+      "bytes": 954890,
+      "sha256": "90d9b2fc5a5314c8be3f1d5962ddcb494f98e8c5561df7c0a1bae1001272489d"
+    },
+    {
+      "path": "references\\720yun_screenshots\\04_library_interior.png",
+      "bytes": 640501,
+      "sha256": "f6673bbbdbd4a3d14771b6b3794ff1c45f59155a24269559e7bef06e81181074"
+    },
+    {
+      "path": "references\\720yun_screenshots\\05_lab_building_1.png",
+      "bytes": 898166,
+      "sha256": "632974dda97eb85e9ebbff504c7af8a5ebbdc173fb728c4165da6a71eca81cb5"
+    },
+    {
+      "path": "references\\720yun_screenshots\\06_college_minzu.png",
+      "bytes": 915173,
+      "sha256": "8cb2d108a2ee85b499d7ad6ab65ec7f1e842434dcb53fbaa1265057caf7cf689"
+    },
+    {
+      "path": "references\\720yun_screenshots\\07_college_bsu.png",
+      "bytes": 877341,
+      "sha256": "793158d0bd82b233f9e072727b51b1575ac1eaa084e8da51fcc981aca247674b"
+    },
+    {
+      "path": "references\\720yun_screenshots\\08_sports_center_exterior.png",
+      "bytes": 876672,
+      "sha256": "73da5995cfbb714f384a8c353ae4aa1fe3ae427a40cb7a70b5f7a43f6fe388c1"
+    },
+    {
+      "path": "references\\720yun_screenshots\\09_natatorium_interior.png",
+      "bytes": 1069187,
+      "sha256": "aca0677008ad989966497c2f766864bfcbdac2fa3106dbd446faa24f2086e158"
+    },
+    {
+      "path": "references\\720yun_screenshots\\10_canteen_01.png",
+      "bytes": 857716,
+      "sha256": "df092ed7b1bc61df4e5f43e3aaa852a40a064f032fd1ea9c8f39ed94d2b49196"
+    },
+    {
+      "path": "references\\720yun_screenshots\\11_lab_building_2.png",
+      "bytes": 835515,
+      "sha256": "fd45726383e0bfc5f8f0ee16dc602942c7f02efc6877e1d2f22b47d4b37cb761"
+    },
+    {
+      "path": "references\\720yun_screenshots\\12_living_zone_aerial.png",
+      "bytes": 1064676,
+      "sha256": "b465bef5593d01860fc6e942b06207dbbe1d58e9ebdc922ccacce4301f4a25d4"
+    },
+    {
+      "path": "references\\720yun_screenshots\\13_teacher_apartment.png",
+      "bytes": 812336,
+      "sha256": "68147c1a4bfd34f4cfcab3e9bce3290d74890c7452e2089beee85e44465494c8"
+    },
+    {
+      "path": "references\\720yun_screenshots\\14_student_living_02.png",
+      "bytes": 838355,
+      "sha256": "034acb39e620b2926f89846e654915cb2791a6e54dafc4f80a510b11a5ec1331"
+    },
+    {
+      "path": "references\\720yun_screenshots\\15_student_living_01.png",
+      "bytes": 879581,
+      "sha256": "f61278cd23a198239ce6e5c934b169d58022488c4880d1a0a3dcb8f65b7c4c0a"
+    },
+    {
+      "path": "references\\720yun_screenshots\\16_teaching_building.png",
+      "bytes": 806002,
+      "sha256": "00f2842c5742e6a3b1b126b0d234c9791b22cf009b904c68d83fefa21d98ca90"
+    },
+    {
+      "path": "references\\720yun_screenshots\\17_coastal_stadium.png",
+      "bytes": 1085470,
+      "sha256": "9e56879da5aab735e44f4048e36535280130ef9ce5103ea891913a6225d57204"
+    },
+    {
+      "path": "references\\720yun_screenshots\\18_academic_zone_aerial.png",
+      "bytes": 1257449,
+      "sha256": "b2d8085b785a6287854779e9d50747c9d964ef637dc705af6d0b1dd68d954d62"
+    },
+    {
+      "path": "references\\720yun_screenshots\\19_college_cuc.png",
+      "bytes": 709325,
+      "sha256": "dd133cc869265d3b18149429f78b2f2df3b55787201ece40cc0a75fb01aa4b79"
+    },
+    {
+      "path": "references\\720yun_screenshots\\20_assembly_hall.png",
+      "bytes": 997653,
+      "sha256": "16fee56f00abc577644deb062bd77a914f8e0f31bd83c45d6cd5a07f353740bb"
+    },
+    {
+      "path": "references\\720yun_screenshots\\21_college_uestc.png",
+      "bytes": 1266754,
+      "sha256": "473ae511839650f15d7d67706e56da47335efba1e390b817cd50888260178f81"
+    },
+    {
+      "path": "references\\720yun_screenshots\\22_college_bupt.png",
+      "bytes": 1316204,
+      "sha256": "de8591137e9580e5133b91e304453e13cc4030a1fa53671cd39a401dc37c68b8"
+    },
+    {
+      "path": "references\\building_reference_photos\\qc_ai_buildings_transparent.png",
+      "bytes": 1214621,
+      "sha256": "8b3c8f41a073473f73d6fe55468e0c187c942b2f7ba74fa0347a45e98a0e25f0"
+    },
+    {
+      "path": "references\\building_reference_photos\\qc_environment_assets.png",
+      "bytes": 348796,
+      "sha256": "799f81c0a23693058a507816a80bb6edad3e984ee9fcbc2fbb21e823cf530980"
+    },
+    {
+      "path": "references\\building_reference_photos\\qc_iso_buildings_transparent.png",
+      "bytes": 533418,
+      "sha256": "d5595bc00d137f4c4e356a6cf6c8bce1f5b01f726673458824ddf82d668bd9ab"
+    },
+    {
+      "path": "references\\official_master_plan\\computed_osm_coords.json",
+      "bytes": 4842,
+      "sha256": "bb53db8a90e15eeb52019613bba2b2f73730b53dd6b359a5c8a652faddce74b5"
+    },
+    {
+      "path": "references\\official_master_plan\\lian_phase1_plan.pdf",
+      "bytes": 296625,
+      "sha256": "ccbffe557d4388d8eb7de16610b23d795ea2382c459c64bd97a0710031e61df8"
+    },
+    {
+      "path": "references\\official_master_plan\\osm_lian_core.xml",
+      "bytes": 653412,
+      "sha256": "9daa6111f17e29a51d1902df38b82860e6569a511cb9aaa816c89c537912f05f"
+    },
+    {
+      "path": "references\\official_master_plan\\osm_lian_diagnostic.png",
+      "bytes": 686219,
+      "sha256": "7229426da898d640a357aaff8f7feaf5c5d7697ae1cfb8aa3fbb34cea32f5f8e"
+    },
+    {
+      "path": "references\\official_master_plan\\osm_lian_exact.xml",
+      "bytes": 675845,
+      "sha256": "7903f6937543964e05f5d405211453febbec7180530b021a5310959b30473613"
+    },
+    {
+      "path": "references\\official_master_plan\\page-1.png",
+      "bytes": 1301800,
+      "sha256": "f8b4ea22fa95c0e70c978c3aa79953cc06934ec79ae598302bff451f9bdb6491"
+    },
+    {
+      "path": "references\\official_master_plan\\page-2.png",
+      "bytes": 1338489,
+      "sha256": "6c4de67ffd9607b694bac8223c65ddf2cd4fe6933d245ddd3993fc6f62403af2"
+    },
+    {
+      "path": "references\\official_master_plan\\page-3.png",
+      "bytes": 1344612,
+      "sha256": "182c621e33db3168f317a3769d2f3cfb84925b912734abf78743924655febc0d"
+    },
+    {
+      "path": "references\\official_vr_screenshots\\step_12.png",
+      "bytes": 726572,
+      "sha256": "4dcaf182338269235385eb3a56b6ac08d8ee6cf9b485c4e4dde7335c1444a74b"
+    },
+    {
+      "path": "references\\official_vr_screenshots\\step_12_shot_2.png",
+      "bytes": 638056,
+      "sha256": "7c1492a6a2edd86146892d8d38fdbaa871ed2d45ea8e9cadac1ea77997ac9a13"
+    },
+    {
+      "path": "references\\official_vr_screenshots\\step_14.png",
+      "bytes": 799259,
+      "sha256": "4892b2a86f2fca3cda4af3a4c949912ed31bf1e17ef21b97ef272be7b25a493d"
+    },
+    {
+      "path": "references\\official_vr_screenshots\\step_18.png",
+      "bytes": 799259,
+      "sha256": "4892b2a86f2fca3cda4af3a4c949912ed31bf1e17ef21b97ef272be7b25a493d"
+    },
+    {
+      "path": "references\\official_vr_screenshots\\step_22_shot_1.png",
+      "bytes": 604125,
+      "sha256": "6750d1d0eb17766c7159b248c5e02a988d6ce4981957db272cf435b52f0ab062"
+    },
+    {
+      "path": "references\\official_vr_screenshots\\step_29_shot_1.png",
+      "bytes": 640918,
+      "sha256": "c6a55d386376a59feccb5c4e82df976456f7472579360103d260cb55797f1f5e"
+    },
+    {
+      "path": "references\\source_index.md",
+      "bytes": 5955,
+      "sha256": "0881526667ad24d45bdfd01c470f96c0210af610c23a3b7bf8a94f7f49681671"
+    }
+  ],
+  "images": [
+    {
+      "r": "buildings\\dedicated_college\\building_college_bsu.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\dedicated_college\\building_college_bupt.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\dedicated_college\\building_college_cuc.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\dedicated_college\\building_college_minzu.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\dedicated_college\\building_college_uestc.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\future_projects\\building_ftz_legal_center_01.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\future_projects\\building_ftz_legal_center_02.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\future_projects\\building_innovation_center.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\future_projects\\building_minzu_practice_center.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_academic\\building_assembly_hall.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_academic\\building_canteen_01.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_academic\\building_coastal_stadium.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_academic\\building_lab_building.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_academic\\building_library.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_academic\\building_sports_center.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_academic\\building_teaching_building.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_living\\building_student_living_01.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_living\\building_student_living_02.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "buildings\\shared_living\\building_teacher_apartment.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\public_spaces\\facility_bus_water_pier.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\public_spaces\\space_campus_entrance.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\public_spaces\\space_central_plaza.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\public_spaces\\space_leisure_park.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\public_spaces\\space_parking_area.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\roads\\road_intersection_node.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\roads\\road_main_avenue.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\roads\\road_pedestrian_greenway.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\roads\\road_secondary.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\terrain\\terrain_tropical_hills.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\vegetation\\veg_coconut_palms.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\vegetation\\veg_flowerbed.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\vegetation\\veg_lawn_patch.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\vegetation\\veg_tropical_trees.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\water\\water_coastline_beach.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "environment\\water\\water_lagoon_surface.png",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "r": "map\\map_base.png",
+      "width": 3200,
+      "height": 2400,
+      "alpha": false
+    },
+    {
+      "r": "map\\map_final.png",
+      "width": 3200,
+      "height": 2400,
+      "alpha": false
+    },
+    {
+      "r": "map\\map_layers\\layer_buildings_existing.png",
+      "width": 3200,
+      "height": 2400,
+      "alpha": true
+    },
+    {
+      "r": "map\\map_layers\\layer_future_projects.png",
+      "width": 3200,
+      "height": 2400,
+      "alpha": true
+    },
+    {
+      "r": "map\\map_layers\\layer_labels.png",
+      "width": 3200,
+      "height": 2400,
+      "alpha": true
+    },
+    {
+      "r": "map\\map_layers\\layer_legend.png",
+      "width": 3200,
+      "height": 2400,
+      "alpha": true
+    },
+    {
+      "r": "map\\map_layers\\layer_roads.png",
+      "width": 3200,
+      "height": 2400,
+      "alpha": true
+    },
+    {
+      "r": "map\\map_layers\\layer_terrain_water.png",
+      "width": 3200,
+      "height": 2400,
+      "alpha": true
+    },
+    {
+      "r": "map\\map_preview.png",
+      "width": 1600,
+      "height": 1200,
+      "alpha": false
+    },
+    {
+      "r": "map\\map_without_labels.png",
+      "width": 3200,
+      "height": 2400,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\01_aerial_overview.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\02_library_exterior.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\03_library_gate.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\04_library_interior.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\05_lab_building_1.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\06_college_minzu.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\07_college_bsu.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\08_sports_center_exterior.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\09_natatorium_interior.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\10_canteen_01.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\11_lab_building_2.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\12_living_zone_aerial.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\13_teacher_apartment.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\14_student_living_02.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\15_student_living_01.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\16_teaching_building.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\17_coastal_stadium.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\18_academic_zone_aerial.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\19_college_cuc.png",
+      "width": 602,
+      "height": 906,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\20_assembly_hall.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\21_college_uestc.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\720yun_screenshots\\22_college_bupt.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\building_reference_photos\\qc_ai_buildings_transparent.png",
+      "width": 1440,
+      "height": 1080,
+      "alpha": false
+    },
+    {
+      "r": "references\\building_reference_photos\\qc_environment_assets.png",
+      "width": 1200,
+      "height": 1200,
+      "alpha": false
+    },
+    {
+      "r": "references\\building_reference_photos\\qc_iso_buildings_transparent.png",
+      "width": 1440,
+      "height": 720,
+      "alpha": false
+    },
+    {
+      "r": "references\\official_master_plan\\osm_lian_diagnostic.png",
+      "width": 2700,
+      "height": 2100,
+      "alpha": true
+    },
+    {
+      "r": "references\\official_master_plan\\page-1.png",
+      "width": 1701,
+      "height": 2292,
+      "alpha": false
+    },
+    {
+      "r": "references\\official_master_plan\\page-2.png",
+      "width": 1701,
+      "height": 2292,
+      "alpha": false
+    },
+    {
+      "r": "references\\official_master_plan\\page-3.png",
+      "width": 1701,
+      "height": 2292,
+      "alpha": false
+    },
+    {
+      "r": "references\\official_vr_screenshots\\step_12.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\official_vr_screenshots\\step_12_shot_2.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\official_vr_screenshots\\step_14.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\official_vr_screenshots\\step_18.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    },
+    {
+      "r": "references\\official_vr_screenshots\\step_22_shot_1.png",
+      "width": 1024,
+      "height": 640,
+      "alpha": false
+    },
+    {
+      "r": "references\\official_vr_screenshots\\step_29_shot_1.png",
+      "width": 822,
+      "height": 1024,
+      "alpha": false
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+import {NextRequest,NextResponse} from 'next/server';
+import {searchBuildings,placeContext,zones,roads} from '../../../core/campus-map';
+export function GET(req:NextRequest){const s=req.nextUrl.searchParams;const id=s.get('id');if(id){const result=placeContext(id);return NextResponse.json(result??{error:'地点不存在'},{status:result?200:404});}return NextResponse.json({places:searchBuildings((s.get('q')??'').slice(0,200),s.get('zone')??'all',s.get('status')??'all'),zones,...(s.get('include')==='roads'?{roads}:{}),routingAvailable:false,verification:'资产包提供的来源与核验声明，非本次独立实地测绘',modelConnected:false},{headers:{'Cache-Control':'public, max-age=300'}});}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "verified_at": "2026-12-03",
+  "zones": [
+    {
+      "zone_id": "dedicated_college",
+      "name": "专享学院带",
+      "name_en": "Dedicated College Zone",
+      "orientation_verified": "西北滨海内侧带状分布（沿博学大道由西南向东北延伸：北邮 → 电子科大 → 中传 → 民大 → 北体）",
+      "color_tint": "#F4E8D1",
+      "accent_color": "#E67E5A",
+      "building_ids": [
+        "COLLEGE_BUPT",
+        "COLLEGE_UESTC",
+        "COLLEGE_CUC",
+        "COLLEGE_MINZU",
+        "COLLEGE_BSU"
+      ],
+      "polygon_norm": [
+        [
+          0.14,
+          0.84
+        ],
+        [
+          0.73,
+          0.16
+        ],
+        [
+          0.76,
+          0.25
+        ],
+        [
+          0.22,
+          0.88
+        ]
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420",
+        "https://www.720yun.com/vr/5dejtgefzu6"
+      ]
+    },
+    {
+      "zone_id": "shared_academic",
+      "name": "教学共享带",
+      "name_en": "Shared Academic Zone",
+      "orientation_verified": "西北滨海地标岬角（滨海体育场、图书馆）+ 中央思源大道学术中轴（会堂、公共教学楼、公共实验楼、一号食堂、综合体育中心）",
+      "color_tint": "#DDF1F8",
+      "accent_color": "#53B2E0",
+      "building_ids": [
+        "LIBRARY",
+        "COASTAL_STADIUM",
+        "SPORTS_CENTER",
+        "ASSEMBLY_HALL",
+        "TEACHING_BUILDING",
+        "LAB_BUILDING",
+        "CANTEEN_01"
+      ],
+      "polygon_norm": [
+        [
+          0.41,
+          0.42
+        ],
+        [
+          0.53,
+          0.22
+        ],
+        [
+          0.8,
+          0.27
+        ],
+        [
+          0.75,
+          0.44
+        ],
+        [
+          0.51,
+          0.72
+        ],
+        [
+          0.45,
+          0.65
+        ]
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420",
+        "https://www.720yun.com/vr/5dejtgefzu6"
+      ]
+    },
+    {
+      "zone_id": "shared_living",
+      "name": "生活共享带",
+      "name_en": "Shared Living Zone",
+      "orientation_verified": "东南内陆依山带状分布（沿明德大道与南湾路：学生生活一区、学生生活二区及南湾路南侧教师公寓）",
+      "color_tint": "#DCF2E6",
+      "accent_color": "#48A878",
+      "building_ids": [
+        "STUDENT_LIVING_01",
+        "STUDENT_LIVING_02",
+        "TEACHER_APARTMENT"
+      ],
+      "polygon_norm": [
+        [
+          0.53,
+          0.75
+        ],
+        [
+          0.71,
+          0.5
+        ],
+        [
+          0.77,
+          0.61
+        ],
+        [
+          0.64,
+          0.87
+        ]
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420",
+        "https://www.720yun.com/vr/5dejtgefzu6"
+      ]
+    },
+    {
+      "zone_id": "future_projects",
+      "name": "未来建设与产教融合扩展区",
+      "name_en": "Future Development & Industry-Education Zone",
+      "orientation_verified": "核心区内已定位地块为黎安国际科创港（电子科大与会堂之间）；二期‘一捺’产教融合区整体位于一期东/东南侧；其余3项待定位项目不预设地块。",
+      "color_tint": "#E8EDF5",
+      "accent_color": "#7A8CA8",
+      "building_ids": [
+        "INNOVATION_CENTER",
+        "MINZU_PRACTICE_CENTER",
+        "FTZ_LEGAL_CENTER_01",
+        "FTZ_LEGAL_CENTER_02"
+      ],
+      "polygon_norm": [
+        [
+          0.32,
+          0.68
+        ],
+        [
+          0.43,
+          0.54
+        ],
+        [
+          0.5,
+          0.65
+        ],
+        [
+          0.39,
+          0.78
+        ]
+      ],
+      "source": [
+        "https://www.study-hn.cn/parkSummaryInfo?code=parkIntroduction",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420",
+        "https://www.720yun.com/vr/5dejtgefzu6"
+      ]
+    }
+  ]
+}

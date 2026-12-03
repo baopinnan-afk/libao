@@ -1,0 +1,610 @@
+{
+  "schema_version": "1.0.0",
+  "verified_at": "2026-12-03",
+  "spatial_relations": [
+    {
+      "building_id": "COLLEGE_BUPT",
+      "name": "北京邮电大学玛丽女王海南学院专享楼",
+      "zone": "dedicated_college",
+      "located": true,
+      "coastline_relation": "靠近西北滨海景观带（步行可达）",
+      "green_space_relation": "毗邻山体缓冲绿地与社区花园",
+      "road_connections": [
+        "博学大道",
+        "思源大道",
+        "至善路"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向博学大道/西北滨海方向",
+      "relative_directions": [
+        {
+          "target_building_id": "COLLEGE_UESTC",
+          "target_name": "电子科技大学格拉斯哥海南学院专享楼",
+          "direction_from_source": "东北",
+          "approx_distance_m": 324
+        }
+      ]
+    },
+    {
+      "building_id": "COLLEGE_UESTC",
+      "name": "电子科技大学格拉斯哥海南学院专享楼",
+      "zone": "dedicated_college",
+      "located": true,
+      "coastline_relation": "靠近西北滨海景观带（步行可达）",
+      "green_space_relation": "毗邻山体缓冲绿地与社区花园",
+      "road_connections": [
+        "博学大道",
+        "思源大道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向博学大道/西北滨海方向",
+      "relative_directions": [
+        {
+          "target_building_id": "COLLEGE_BUPT",
+          "target_name": "北京邮电大学玛丽女王海南学院专享楼",
+          "direction_from_source": "西南",
+          "approx_distance_m": 324
+        },
+        {
+          "target_building_id": "INNOVATION_CENTER",
+          "target_name": "创新创业与产业孵化中心（黎安国际科创港）",
+          "direction_from_source": "东",
+          "approx_distance_m": 251
+        }
+      ]
+    },
+    {
+      "building_id": "COLLEGE_CUC",
+      "name": "中国传媒大学海南国际学院专享楼",
+      "zone": "dedicated_college",
+      "located": true,
+      "coastline_relation": "靠近西北滨海景观带（步行可达）",
+      "green_space_relation": "毗邻山体缓冲绿地与社区花园",
+      "road_connections": [
+        "博学大道",
+        "思源大道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向博学大道/西北滨海方向",
+      "relative_directions": [
+        {
+          "target_building_id": "COASTAL_STADIUM",
+          "target_name": "滨海体育场",
+          "direction_from_source": "西北",
+          "approx_distance_m": 278
+        },
+        {
+          "target_building_id": "TEACHING_BUILDING",
+          "target_name": "公共教学楼",
+          "direction_from_source": "东北",
+          "approx_distance_m": 311
+        },
+        {
+          "target_building_id": "ASSEMBLY_HALL",
+          "target_name": "会堂",
+          "direction_from_source": "南",
+          "approx_distance_m": 320
+        },
+        {
+          "target_building_id": "INNOVATION_CENTER",
+          "target_name": "创新创业与产业孵化中心（黎安国际科创港）",
+          "direction_from_source": "西南",
+          "approx_distance_m": 385
+        }
+      ]
+    },
+    {
+      "building_id": "COLLEGE_MINZU",
+      "name": "中央民族大学海南国际学院专享楼",
+      "zone": "dedicated_college",
+      "located": true,
+      "coastline_relation": "靠近西北滨海景观带（步行可达）",
+      "green_space_relation": "毗邻山体缓冲绿地与社区花园",
+      "road_connections": [
+        "博学大道",
+        "思源大道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向博学大道/西北滨海方向",
+      "relative_directions": [
+        {
+          "target_building_id": "LIBRARY",
+          "target_name": "图书馆（暨国际学习中心）",
+          "direction_from_source": "西",
+          "approx_distance_m": 277
+        },
+        {
+          "target_building_id": "COLLEGE_BSU",
+          "target_name": "北京体育大学海南国际学院专享楼",
+          "direction_from_source": "东北",
+          "approx_distance_m": 226
+        },
+        {
+          "target_building_id": "LAB_BUILDING",
+          "target_name": "公共实验楼",
+          "direction_from_source": "东南",
+          "approx_distance_m": 166
+        }
+      ]
+    },
+    {
+      "building_id": "COLLEGE_BSU",
+      "name": "北京体育大学海南国际学院专享楼",
+      "zone": "dedicated_college",
+      "located": true,
+      "coastline_relation": "靠近西北滨海景观带（步行可达）",
+      "green_space_relation": "毗邻山体缓冲绿地与社区花园",
+      "road_connections": [
+        "博学大道",
+        "思源大道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向博学大道/西北滨海方向",
+      "relative_directions": [
+        {
+          "target_building_id": "COLLEGE_MINZU",
+          "target_name": "中央民族大学海南国际学院专享楼",
+          "direction_from_source": "西南",
+          "approx_distance_m": 226
+        },
+        {
+          "target_building_id": "SPORTS_CENTER",
+          "target_name": "综合体育中心",
+          "direction_from_source": "东南",
+          "approx_distance_m": 194
+        }
+      ]
+    },
+    {
+      "building_id": "LIBRARY",
+      "name": "图书馆（暨国际学习中心）",
+      "zone": "shared_academic",
+      "located": true,
+      "coastline_relation": "紧邻新村潟湖滨海绿带（一线临海）",
+      "green_space_relation": "连接滨海生态绿带",
+      "road_connections": [
+        "博学大道",
+        "滨海休闲慢行绿道"
+      ],
+      "pedestrian_connections": [
+        "滨海休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向博学大道/西北滨海方向",
+      "relative_directions": [
+        {
+          "target_building_id": "COASTAL_STADIUM",
+          "target_name": "滨海体育场",
+          "direction_from_source": "西南",
+          "approx_distance_m": 252
+        },
+        {
+          "target_building_id": "COLLEGE_MINZU",
+          "target_name": "中央民族大学海南国际学院专享楼",
+          "direction_from_source": "东",
+          "approx_distance_m": 277
+        },
+        {
+          "target_building_id": "LAB_BUILDING",
+          "target_name": "公共实验楼",
+          "direction_from_source": "东南",
+          "approx_distance_m": 395
+        }
+      ]
+    },
+    {
+      "building_id": "COASTAL_STADIUM",
+      "name": "滨海体育场",
+      "zone": "shared_academic",
+      "located": true,
+      "coastline_relation": "紧邻新村潟湖滨海绿带（一线临海）",
+      "green_space_relation": "连接滨海生态绿带",
+      "road_connections": [
+        "博学大道",
+        "滨海休闲慢行绿道"
+      ],
+      "pedestrian_connections": [
+        "滨海休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向博学大道/西北滨海方向",
+      "relative_directions": [
+        {
+          "target_building_id": "LIBRARY",
+          "target_name": "图书馆（暨国际学习中心）",
+          "direction_from_source": "东北",
+          "approx_distance_m": 252
+        },
+        {
+          "target_building_id": "COLLEGE_CUC",
+          "target_name": "中国传媒大学海南国际学院专享楼",
+          "direction_from_source": "东南",
+          "approx_distance_m": 278
+        }
+      ]
+    },
+    {
+      "building_id": "SPORTS_CENTER",
+      "name": "综合体育中心",
+      "zone": "shared_academic",
+      "located": true,
+      "coastline_relation": "位于园区内陆/依山一侧",
+      "green_space_relation": "衔接中央教学景观绿轴",
+      "road_connections": [
+        "思源大道",
+        "明德大道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向思源大道中央轴",
+      "relative_directions": [
+        {
+          "target_building_id": "COLLEGE_BSU",
+          "target_name": "北京体育大学海南国际学院专享楼",
+          "direction_from_source": "西北",
+          "approx_distance_m": 194
+        },
+        {
+          "target_building_id": "CANTEEN_01",
+          "target_name": "一号食堂",
+          "direction_from_source": "南",
+          "approx_distance_m": 143
+        },
+        {
+          "target_building_id": "LAB_BUILDING",
+          "target_name": "公共实验楼",
+          "direction_from_source": "西南",
+          "approx_distance_m": 292
+        }
+      ]
+    },
+    {
+      "building_id": "ASSEMBLY_HALL",
+      "name": "会堂",
+      "zone": "shared_academic",
+      "located": true,
+      "coastline_relation": "位于园区内陆/依山一侧",
+      "green_space_relation": "衔接中央教学景观绿轴",
+      "road_connections": [
+        "思源大道",
+        "明德大道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向思源大道中央轴",
+      "relative_directions": [
+        {
+          "target_building_id": "COLLEGE_CUC",
+          "target_name": "中国传媒大学海南国际学院专享楼",
+          "direction_from_source": "北",
+          "approx_distance_m": 320
+        },
+        {
+          "target_building_id": "STUDENT_LIVING_01",
+          "target_name": "学生生活一区",
+          "direction_from_source": "东",
+          "approx_distance_m": 273
+        },
+        {
+          "target_building_id": "INNOVATION_CENTER",
+          "target_name": "创新创业与产业孵化中心（黎安国际科创港）",
+          "direction_from_source": "西",
+          "approx_distance_m": 265
+        }
+      ]
+    },
+    {
+      "building_id": "TEACHING_BUILDING",
+      "name": "公共教学楼",
+      "zone": "shared_academic",
+      "located": true,
+      "coastline_relation": "位于园区内陆/依山一侧",
+      "green_space_relation": "衔接中央教学景观绿轴",
+      "road_connections": [
+        "思源大道",
+        "教育休闲慢行绿道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向思源大道中央轴",
+      "relative_directions": [
+        {
+          "target_building_id": "LAB_BUILDING",
+          "target_name": "公共实验楼",
+          "direction_from_source": "东北",
+          "approx_distance_m": 221
+        },
+        {
+          "target_building_id": "COLLEGE_CUC",
+          "target_name": "中国传媒大学海南国际学院专享楼",
+          "direction_from_source": "西南",
+          "approx_distance_m": 311
+        },
+        {
+          "target_building_id": "STUDENT_LIVING_01",
+          "target_name": "学生生活一区",
+          "direction_from_source": "南",
+          "approx_distance_m": 474
+        },
+        {
+          "target_building_id": "STUDENT_LIVING_02",
+          "target_name": "学生生活二区",
+          "direction_from_source": "东南",
+          "approx_distance_m": 349
+        }
+      ]
+    },
+    {
+      "building_id": "LAB_BUILDING",
+      "name": "公共实验楼",
+      "zone": "shared_academic",
+      "located": true,
+      "coastline_relation": "靠近西北滨海景观带（步行可达）",
+      "green_space_relation": "衔接中央教学景观绿轴",
+      "road_connections": [
+        "思源大道",
+        "教育休闲慢行绿道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向思源大道中央轴",
+      "relative_directions": [
+        {
+          "target_building_id": "TEACHING_BUILDING",
+          "target_name": "公共教学楼",
+          "direction_from_source": "西南",
+          "approx_distance_m": 221
+        },
+        {
+          "target_building_id": "COLLEGE_MINZU",
+          "target_name": "中央民族大学海南国际学院专享楼",
+          "direction_from_source": "西北",
+          "approx_distance_m": 166
+        },
+        {
+          "target_building_id": "CANTEEN_01",
+          "target_name": "一号食堂",
+          "direction_from_source": "东",
+          "approx_distance_m": 214
+        },
+        {
+          "target_building_id": "SPORTS_CENTER",
+          "target_name": "综合体育中心",
+          "direction_from_source": "东北",
+          "approx_distance_m": 292
+        }
+      ]
+    },
+    {
+      "building_id": "CANTEEN_01",
+      "name": "一号食堂",
+      "zone": "shared_academic",
+      "located": true,
+      "coastline_relation": "位于园区内陆/依山一侧",
+      "green_space_relation": "衔接中央教学景观绿轴",
+      "road_connections": [
+        "明德大道",
+        "思源大道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向思源大道中央轴",
+      "relative_directions": [
+        {
+          "target_building_id": "SPORTS_CENTER",
+          "target_name": "综合体育中心",
+          "direction_from_source": "北",
+          "approx_distance_m": 143
+        },
+        {
+          "target_building_id": "LAB_BUILDING",
+          "target_name": "公共实验楼",
+          "direction_from_source": "西",
+          "approx_distance_m": 214
+        },
+        {
+          "target_building_id": "STUDENT_LIVING_02",
+          "target_name": "学生生活二区",
+          "direction_from_source": "西南",
+          "approx_distance_m": 502
+        }
+      ]
+    },
+    {
+      "building_id": "STUDENT_LIVING_01",
+      "name": "学生生活一区",
+      "zone": "shared_living",
+      "located": true,
+      "coastline_relation": "位于园区内陆/依山一侧",
+      "green_space_relation": "毗邻山体缓冲绿地与社区花园",
+      "road_connections": [
+        "明德大道",
+        "南湾路"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向明德大道/南湾路",
+      "relative_directions": [
+        {
+          "target_building_id": "STUDENT_LIVING_02",
+          "target_name": "学生生活二区",
+          "direction_from_source": "东北",
+          "approx_distance_m": 260
+        },
+        {
+          "target_building_id": "ASSEMBLY_HALL",
+          "target_name": "会堂",
+          "direction_from_source": "西",
+          "approx_distance_m": 273
+        },
+        {
+          "target_building_id": "TEACHING_BUILDING",
+          "target_name": "公共教学楼",
+          "direction_from_source": "北",
+          "approx_distance_m": 474
+        },
+        {
+          "target_building_id": "TEACHER_APARTMENT",
+          "target_name": "教师公寓",
+          "direction_from_source": "东南",
+          "approx_distance_m": 265
+        }
+      ]
+    },
+    {
+      "building_id": "STUDENT_LIVING_02",
+      "name": "学生生活二区",
+      "zone": "shared_living",
+      "located": true,
+      "coastline_relation": "位于园区内陆/依山一侧",
+      "green_space_relation": "毗邻山体缓冲绿地与社区花园",
+      "road_connections": [
+        "明德大道",
+        "南湾路"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向明德大道/南湾路",
+      "relative_directions": [
+        {
+          "target_building_id": "STUDENT_LIVING_01",
+          "target_name": "学生生活一区",
+          "direction_from_source": "西南",
+          "approx_distance_m": 260
+        },
+        {
+          "target_building_id": "TEACHING_BUILDING",
+          "target_name": "公共教学楼",
+          "direction_from_source": "西北",
+          "approx_distance_m": 349
+        },
+        {
+          "target_building_id": "CANTEEN_01",
+          "target_name": "一号食堂",
+          "direction_from_source": "东北",
+          "approx_distance_m": 502
+        },
+        {
+          "target_building_id": "TEACHER_APARTMENT",
+          "target_name": "教师公寓",
+          "direction_from_source": "西南",
+          "approx_distance_m": 443
+        }
+      ]
+    },
+    {
+      "building_id": "TEACHER_APARTMENT",
+      "name": "教师公寓",
+      "zone": "shared_living",
+      "located": true,
+      "coastline_relation": "位于园区内陆/依山一侧",
+      "green_space_relation": "毗邻山体缓冲绿地与社区花园",
+      "road_connections": [
+        "南湾路"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向明德大道/南湾路",
+      "relative_directions": [
+        {
+          "target_building_id": "STUDENT_LIVING_01",
+          "target_name": "学生生活一区",
+          "direction_from_source": "西北",
+          "approx_distance_m": 265
+        },
+        {
+          "target_building_id": "STUDENT_LIVING_02",
+          "target_name": "学生生活二区",
+          "direction_from_source": "东北",
+          "approx_distance_m": 443
+        }
+      ]
+    },
+    {
+      "building_id": "INNOVATION_CENTER",
+      "name": "创新创业与产业孵化中心（黎安国际科创港）",
+      "zone": "future_projects",
+      "located": true,
+      "coastline_relation": "位于园区内陆/依山一侧",
+      "green_space_relation": "毗邻山体缓冲绿地与社区花园",
+      "road_connections": [
+        "博学大道",
+        "思源大道",
+        "明德大道"
+      ],
+      "pedestrian_connections": [
+        "教育休闲慢行绿道"
+      ],
+      "entrance_orientation": "面向博学大道/西北滨海方向",
+      "relative_directions": [
+        {
+          "target_building_id": "COLLEGE_UESTC",
+          "target_name": "电子科技大学格拉斯哥海南学院专享楼",
+          "direction_from_source": "西",
+          "approx_distance_m": 251
+        },
+        {
+          "target_building_id": "COLLEGE_CUC",
+          "target_name": "中国传媒大学海南国际学院专享楼",
+          "direction_from_source": "东北",
+          "approx_distance_m": 385
+        },
+        {
+          "target_building_id": "ASSEMBLY_HALL",
+          "target_name": "会堂",
+          "direction_from_source": "东",
+          "approx_distance_m": 265
+        }
+      ]
+    },
+    {
+      "building_id": "MINZU_PRACTICE_CENTER",
+      "zone": "future_projects",
+      "located": false,
+      "coastline_relation": "未核实（坐标保留null）",
+      "green_space_relation": "未核实",
+      "road_connections": [],
+      "pedestrian_connections": [],
+      "entrance_orientation": null,
+      "relative_directions": []
+    },
+    {
+      "building_id": "FTZ_LEGAL_CENTER_01",
+      "zone": "future_projects",
+      "located": false,
+      "coastline_relation": "未核实（坐标保留null）",
+      "green_space_relation": "未核实",
+      "road_connections": [],
+      "pedestrian_connections": [],
+      "entrance_orientation": null,
+      "relative_directions": []
+    },
+    {
+      "building_id": "FTZ_LEGAL_CENTER_02",
+      "zone": "future_projects",
+      "located": false,
+      "coastline_relation": "未核实（坐标保留null）",
+      "green_space_relation": "未核实",
+      "road_connections": [],
+      "pedestrian_connections": [],
+      "entrance_orientation": null,
+      "relative_directions": []
+    }
+  ]
+}

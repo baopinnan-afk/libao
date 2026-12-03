@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {isCurrent,transition,type Content,type Member} from '../core/workflow.ts';
+const c:Content={id:'1',parkId:'a',departmentId:'d',authorId:'author',status:'draft',title:'通知',body:'测试',validFrom:'2026-01-01T00:00:00Z',validUntil:'2027-01-01T00:00:00Z',version:1};
+const m:Member={userId:'reviewer',parkId:'a',departmentId:'d',role:'reviewer'};
+test('完整审核链',()=>{let x=transition(c,'pending',m);x=transition(x,'approved',m);x=transition(x,'published',m);assert.equal(x.version,4);assert.ok(isCurrent(x,new Date('2026-06-01')))});
+test('禁止跨园区',()=>assert.throws(()=>transition(c,'pending',{...m,parkId:'b'})));
+test('禁止跨部门',()=>assert.throws(()=>transition(c,'pending',{...m,departmentId:'other'})));
+test('平台管理员不能发布业务',()=>assert.throws(()=>transition({...c,status:'approved'},'published',{...m,role:'platform_admin'})));
+test('维护者不能审核',()=>assert.throws(()=>transition({...c,status:'pending'},'approved',{...m,role:'editor'})));
+test('禁止自审',()=>assert.throws(()=>transition({...c,status:'pending'},'approved',{...m,userId:'author'})));
+test('禁止跳过审核',()=>assert.throws(()=>transition(c,'published',m)));
+test('过期/未生效/草稿不得检索',()=>{assert.equal(isCurrent({...c,status:'published'},new Date('2027-01-01')),false);assert.equal(isCurrent({...c,status:'published'},new Date('2025-01-01')),false);assert.equal(isCurrent(c,new Date('2026-06-01')),false)});
+test('无效日期拒绝',()=>assert.throws(()=>transition({...c,validUntil:'bad'},'pending',m)));

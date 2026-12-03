@@ -1,0 +1,893 @@
+{
+  "schema_version": "1.0.0",
+  "project": "LIBAO 黎宝 - 海南陵水黎安国际教育创新试验区数字地图",
+  "coordinate_system": {
+    "type": "normalized_2d",
+    "origin": "top_left",
+    "x_axis": "right (east)",
+    "y_axis": "down (south)",
+    "range": [
+      0.0,
+      1.0
+    ],
+    "map_canvas_px": [
+      3200,
+      2400
+    ],
+    "geo_projection_wgs84_bbox": {
+      "lon_min": 110.0012,
+      "lon_max": 110.027335,
+      "lat_min": 18.39,
+      "lat_max": 18.4086
+    }
+  },
+  "verified_at": "2026-12-03",
+  "buildings": [
+    {
+      "building_id": "COLLEGE_BUPT",
+      "name": "北京邮电大学玛丽女王海南学院专享楼",
+      "name_en": "BUPT Queen Mary Hainan College",
+      "zone": "dedicated_college",
+      "status": "existing",
+      "position": {
+        "x": 0.21165,
+        "y": 0.77302
+      },
+      "footprint": {
+        "width": 0.08272,
+        "height": 0.1144
+      },
+      "rotation": 65.7,
+      "wgs84": {
+        "lat": 18.394222,
+        "lon": 110.006732
+      },
+      "panorama_id": "PANORAMA_022",
+      "panorama_ids": [
+        "PANORAMA_022"
+      ],
+      "asset_path": "buildings/dedicated_college/building_college_bupt.png",
+      "position_confidence": "high",
+      "visual_weight": "primary_focus",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "两栋现代浅白预制框格主楼（A座5F+B1、B座6F+B1），前角嵌入砖红/陶土色水平遮阳百叶塔体，屋顶设白色花架与局部绿植屋面，围合几何棋盘格绿地石材广场。",
+      "scale_info": "一期总建筑面积约2.7万平方米，2025年12月26日正式启用；黎宝核心服务对象。",
+      "adjacent_buildings": [
+        "COLLEGE_UESTC"
+      ],
+      "connected_roads": [
+        "博学大道",
+        "思源大道",
+        "至善路"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420",
+        "https://qmsh.bupt.edu.cn"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "COLLEGE_UESTC",
+      "name": "电子科技大学格拉斯哥海南学院专享楼",
+      "name_en": "UESTC Glasgow College Hainan",
+      "zone": "dedicated_college",
+      "status": "existing",
+      "position": {
+        "x": 0.30938,
+        "y": 0.6843
+      },
+      "footprint": {
+        "width": 0.08355,
+        "height": 0.09332
+      },
+      "rotation": 138.3,
+      "wgs84": {
+        "lat": 18.395872,
+        "lon": 110.009286
+      },
+      "panorama_id": "PANORAMA_021",
+      "panorama_ids": [
+        "PANORAMA_021"
+      ],
+      "asset_path": "buildings/dedicated_college/building_college_uestc.png",
+      "position_confidence": "high",
+      "visual_weight": "standard",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "5层流线型现代学院建筑，采用圆润白色连续水平阳台飘带配宝蓝色板边线条，内嵌暖姜黄色墙面立面。",
+      "scale_info": "一期总建筑面积约2.69万平方米。",
+      "adjacent_buildings": [
+        "COLLEGE_BUPT",
+        "INNOVATION_CENTER"
+      ],
+      "connected_roads": [
+        "博学大道",
+        "思源大道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "COLLEGE_CUC",
+      "name": "中国传媒大学海南国际学院专享楼",
+      "name_en": "CUC Hainan International College",
+      "zone": "dedicated_college",
+      "status": "existing",
+      "position": {
+        "x": 0.48993,
+        "y": 0.52238
+      },
+      "footprint": {
+        "width": 0.09092,
+        "height": 0.0964
+      },
+      "rotation": 53.7,
+      "wgs84": {
+        "lat": 18.398884,
+        "lon": 110.014004
+      },
+      "panorama_id": "PANORAMA_019",
+      "panorama_ids": [
+        "PANORAMA_019"
+      ],
+      "asset_path": "buildings/dedicated_college/building_college_cuc.png",
+      "position_confidence": "high",
+      "visual_weight": "standard",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "A/B/C三翼呈U形‘海鸟展翅’构图，4-5层白灰现代体量坐落于暖赭黄基座上，配大尺度斜切出挑屋檐、蓝色竖向百叶与大台阶入口广场。",
+      "scale_info": "建筑面积约2.5万平方米。",
+      "adjacent_buildings": [
+        "COASTAL_STADIUM",
+        "TEACHING_BUILDING",
+        "ASSEMBLY_HALL",
+        "INNOVATION_CENTER"
+      ],
+      "connected_roads": [
+        "博学大道",
+        "思源大道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "COLLEGE_MINZU",
+      "name": "中央民族大学海南国际学院专享楼",
+      "name_en": "Minzu University Hainan International College",
+      "zone": "dedicated_college",
+      "status": "existing",
+      "position": {
+        "x": 0.61497,
+        "y": 0.30348
+      },
+      "footprint": {
+        "width": 0.06821,
+        "height": 0.09946
+      },
+      "rotation": 121.3,
+      "wgs84": {
+        "lat": 18.402955,
+        "lon": 110.017272
+      },
+      "panorama_id": "PANORAMA_006",
+      "panorama_ids": [
+        "PANORAMA_006"
+      ],
+      "asset_path": "buildings/dedicated_college/building_college_minzu.png",
+      "position_confidence": "high",
+      "visual_weight": "standard",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "博雅楼与博文楼双翼通过高层连廊相连，4层浅灰砖立面配深灰出挑坡屋檐及几何穿孔格栅，入口设刻字景观石。",
+      "scale_info": "建筑面积约20,095平方米。",
+      "adjacent_buildings": [
+        "LIBRARY",
+        "COLLEGE_BSU",
+        "LAB_BUILDING"
+      ],
+      "connected_roads": [
+        "博学大道",
+        "思源大道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "COLLEGE_BSU",
+      "name": "北京体育大学海南国际学院专享楼",
+      "name_en": "BSU Hainan International College",
+      "zone": "dedicated_college",
+      "status": "existing",
+      "position": {
+        "x": 0.68081,
+        "y": 0.23731
+      },
+      "footprint": {
+        "width": 0.09637,
+        "height": 0.09984
+      },
+      "rotation": 116.4,
+      "wgs84": {
+        "lat": 18.404186,
+        "lon": 110.018993
+      },
+      "panorama_id": "PANORAMA_007",
+      "panorama_ids": [
+        "PANORAMA_007"
+      ],
+      "asset_path": "buildings/dedicated_college/building_college_bsu.png",
+      "position_confidence": "high",
+      "visual_weight": "standard",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "4层U形围合庭院式红砖/陶土色立面建筑，穿插浅灰水平退层线条与红砖镂空花墙，前设椭圆形绿地与刻字景石。",
+      "scale_info": "建筑面积约24,830.28平方米（阿尔伯塔国际休闲体育与旅游学院）。",
+      "adjacent_buildings": [
+        "COLLEGE_MINZU",
+        "SPORTS_CENTER"
+      ],
+      "connected_roads": [
+        "博学大道",
+        "思源大道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "LIBRARY",
+      "name": "图书馆（暨国际学习中心）",
+      "name_en": "Library & International Learning Center",
+      "zone": "shared_academic",
+      "status": "existing",
+      "position": {
+        "x": 0.51447,
+        "y": 0.29189
+      },
+      "footprint": {
+        "width": 0.06104,
+        "height": 0.0832
+      },
+      "rotation": 45.0,
+      "wgs84": {
+        "lat": 18.402997,
+        "lon": 110.014753
+      },
+      "panorama_id": "PANORAMA_002",
+      "panorama_ids": [
+        "PANORAMA_002",
+        "PANORAMA_003",
+        "PANORAMA_004"
+      ],
+      "asset_path": "buildings/shared_academic/building_library.png",
+      "position_confidence": "high",
+      "visual_weight": "secondary_focus",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "园区核心视觉制高点：19层椭圆‘灯塔’主塔配4层海南省花‘三角梅’五瓣退台裙楼，白色黎族甘工鸟图腾穿孔遮阳幕墙、屋顶绿化平台与入口椭圆形镜面水池。",
+      "scale_info": "占地约96亩，总建筑面积约8万平方米（地上19层/裙楼4层、地下2层）。",
+      "adjacent_buildings": [
+        "COASTAL_STADIUM",
+        "COLLEGE_MINZU",
+        "LAB_BUILDING"
+      ],
+      "connected_roads": [
+        "博学大道",
+        "滨海休闲慢行绿道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "COASTAL_STADIUM",
+      "name": "滨海体育场",
+      "name_en": "Coastal Stadium",
+      "zone": "shared_academic",
+      "status": "existing",
+      "position": {
+        "x": 0.46229,
+        "y": 0.39255
+      },
+      "footprint": {
+        "width": 0.08005,
+        "height": 0.13136
+      },
+      "rotation": 105.8,
+      "wgs84": {
+        "lat": 18.401298,
+        "lon": 110.013282
+      },
+      "panorama_id": "PANORAMA_017",
+      "panorama_ids": [
+        "PANORAMA_017"
+      ],
+      "asset_path": "buildings/shared_academic/building_coastal_stadium.png",
+      "position_confidence": "high",
+      "visual_weight": "tertiary_focus",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "紧邻新村潟湖海岸的开放式体育场：亮蓝色8道塑胶跑道与绿色标准足球场，西侧设标志性白色混凝土‘海上帆船’折面拱形看台与蓝白座席。",
+      "scale_info": "总建筑面积约5,307平方米，约10,000个座席。",
+      "adjacent_buildings": [
+        "LIBRARY",
+        "COLLEGE_CUC"
+      ],
+      "connected_roads": [
+        "博学大道",
+        "滨海休闲慢行绿道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "SPORTS_CENTER",
+      "name": "综合体育中心",
+      "name_en": "Comprehensive Sports Center",
+      "zone": "shared_academic",
+      "status": "existing",
+      "position": {
+        "x": 0.73462,
+        "y": 0.29831
+      },
+      "footprint": {
+        "width": 0.10743,
+        "height": 0.14833
+      },
+      "rotation": 116.5,
+      "wgs84": {
+        "lat": 18.403051,
+        "lon": 110.020399
+      },
+      "panorama_id": "PANORAMA_008",
+      "panorama_ids": [
+        "PANORAMA_008",
+        "PANORAMA_009"
+      ],
+      "asset_path": "buildings/shared_academic/building_sports_center.png",
+      "position_confidence": "high",
+      "visual_weight": "tertiary_focus",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "由白色穿孔几何幕墙游泳馆（中部银色弧形金属屋脊）、白色镂空体育馆（半圆形大台阶入口）及室外蓝色塑胶跑道田径场组成。",
+      "scale_info": "总用地面积约4.9万平方米，总建筑面积约3.3万平方米（游泳馆14,431.53㎡，地下1层地上4层）。",
+      "adjacent_buildings": [
+        "COLLEGE_BSU",
+        "CANTEEN_01",
+        "LAB_BUILDING"
+      ],
+      "connected_roads": [
+        "思源大道",
+        "明德大道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "ASSEMBLY_HALL",
+      "name": "会堂",
+      "name_en": "Student Assembly Hall",
+      "zone": "shared_academic",
+      "status": "existing",
+      "position": {
+        "x": 0.49574,
+        "y": 0.67787
+      },
+      "footprint": {
+        "width": 0.02406,
+        "height": 0.03128
+      },
+      "rotation": 56.9,
+      "wgs84": {
+        "lat": 18.395992,
+        "lon": 110.014156
+      },
+      "panorama_id": "PANORAMA_020",
+      "panorama_ids": [
+        "PANORAMA_020"
+      ],
+      "asset_path": "buildings/shared_academic/building_assembly_hall.png",
+      "position_confidence": "high",
+      "visual_weight": "tertiary_focus",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "‘前圆后方、中轴对称’的暖米黄色石材圆柱鼓形建筑，外围竖向石柱与狭长高窗结合，外挂盘旋上升的室外螺旋坡道，前接放射状石材广场。",
+      "scale_info": "总建筑面积约8,437平方米，建筑高度约19.7米。",
+      "adjacent_buildings": [
+        "COLLEGE_CUC",
+        "STUDENT_LIVING_01",
+        "INNOVATION_CENTER"
+      ],
+      "connected_roads": [
+        "思源大道",
+        "明德大道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "TEACHING_BUILDING",
+      "name": "公共教学楼",
+      "name_en": "Public Teaching Building",
+      "zone": "shared_academic",
+      "status": "existing",
+      "position": {
+        "x": 0.59153,
+        "y": 0.45494
+      },
+      "footprint": {
+        "width": 0.06776,
+        "height": 0.07393
+      },
+      "rotation": 48.7,
+      "wgs84": {
+        "lat": 18.400138,
+        "lon": 110.01666
+      },
+      "panorama_id": "PANORAMA_016",
+      "panorama_ids": [
+        "PANORAMA_016"
+      ],
+      "asset_path": "buildings/shared_academic/building_teaching_building.png",
+      "position_confidence": "high",
+      "visual_weight": "standard",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "灵感源自古代‘孔明锁’榫卯结构，4-5层米白色交错退台体量配青绿色玻璃护栏、屋顶绿化露台，并以双层架空空中连廊横跨园区道路。",
+      "scale_info": "含107间公共教室及共享研讨空间。",
+      "adjacent_buildings": [
+        "LAB_BUILDING",
+        "COLLEGE_CUC",
+        "STUDENT_LIVING_01",
+        "STUDENT_LIVING_02"
+      ],
+      "connected_roads": [
+        "思源大道",
+        "教育休闲慢行绿道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "LAB_BUILDING",
+      "name": "公共实验楼",
+      "name_en": "Public Laboratory Building",
+      "zone": "shared_academic",
+      "status": "existing",
+      "position": {
+        "x": 0.64461,
+        "y": 0.37401
+      },
+      "footprint": {
+        "width": 0.05758,
+        "height": 0.08769
+      },
+      "rotation": 52.0,
+      "wgs84": {
+        "lat": 18.401643,
+        "lon": 110.018047
+      },
+      "panorama_id": "PANORAMA_005",
+      "panorama_ids": [
+        "PANORAMA_005",
+        "PANORAMA_011"
+      ],
+      "asset_path": "buildings/shared_academic/building_lab_building.png",
+      "position_confidence": "high",
+      "visual_weight": "standard",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "4层浅米白现代实验综合楼，围合内向绿化庭院，屋顶设陶土色阶梯绿化露台，与南侧公共教学楼遥相呼应，沿中轴绿道直望图书馆。",
+      "scale_info": "总建筑面积超2万平方米，含99间各类专业实验室。",
+      "adjacent_buildings": [
+        "TEACHING_BUILDING",
+        "COLLEGE_MINZU",
+        "CANTEEN_01",
+        "SPORTS_CENTER"
+      ],
+      "connected_roads": [
+        "思源大道",
+        "教育休闲慢行绿道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "CANTEEN_01",
+      "name": "一号食堂",
+      "name_en": "Canteen No. 1",
+      "zone": "shared_academic",
+      "status": "existing",
+      "position": {
+        "x": 0.72217,
+        "y": 0.36556
+      },
+      "footprint": {
+        "width": 0.03037,
+        "height": 0.02903
+      },
+      "rotation": 45.8,
+      "wgs84": {
+        "lat": 18.401801,
+        "lon": 110.020074
+      },
+      "panorama_id": "PANORAMA_010",
+      "panorama_ids": [
+        "PANORAMA_010"
+      ],
+      "asset_path": "buildings/shared_academic/building_canteen_01.png",
+      "position_confidence": "high",
+      "visual_weight": "standard",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "2-3层复合形态现代食堂：一翼为陶土砖红竖向格栅与太阳能光伏坡屋顶，另一翼为米白浅灰折角体量配室外斜梯。",
+      "scale_info": "紧邻综合体育中心田径场与公共实验楼的一期共享餐饮设施。",
+      "adjacent_buildings": [
+        "SPORTS_CENTER",
+        "LAB_BUILDING",
+        "STUDENT_LIVING_02"
+      ],
+      "connected_roads": [
+        "明德大道",
+        "思源大道"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "STUDENT_LIVING_01",
+      "name": "学生生活一区",
+      "name_en": "Student Living Zone 1",
+      "zone": "shared_living",
+      "status": "existing",
+      "position": {
+        "x": 0.595,
+        "y": 0.68535
+      },
+      "footprint": {
+        "width": 0.10809,
+        "height": 0.17114
+      },
+      "rotation": 59.9,
+      "wgs84": {
+        "lat": 18.395852,
+        "lon": 110.01675
+      },
+      "panorama_id": "PANORAMA_015",
+      "panorama_ids": [
+        "PANORAMA_015",
+        "PANORAMA_012"
+      ],
+      "asset_path": "buildings/shared_living/building_student_living_01.png",
+      "position_confidence": "high",
+      "visual_weight": "cluster",
+      "is_cluster": true,
+      "building_count_verified": 11,
+      "building_count_note": "已核实：10栋宿舍楼 + 1栋学生食堂/商业楼（中建一局/中新网/720云全景证实；OSM已测绘独立楼栋轮廓）",
+      "architecture_summary": "同济大学建筑设计研究院操刀的‘山谷课堂’与‘空中游廊’组团：10栋6-12层米白退台宿舍楼由架空连廊与立体屋顶花园串联，含1栋商业/食堂楼及2片蓝色室外篮球场。",
+      "scale_info": "用地面积54,477.73㎡，总建筑面积81,715㎡（10栋宿舍+1栋食堂/商业，1,583间宿舍，可容纳约5,035名学生）。",
+      "adjacent_buildings": [
+        "STUDENT_LIVING_02",
+        "ASSEMBLY_HALL",
+        "TEACHING_BUILDING",
+        "TEACHER_APARTMENT"
+      ],
+      "connected_roads": [
+        "明德大道",
+        "南湾路"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420",
+        "https://www.archina.com/index.php?a=show&g=works&id=159461&m=index (SSL过期无法直连，经搜索摘要交叉核实)"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "STUDENT_LIVING_02",
+      "name": "学生生活二区",
+      "name_en": "Student Living Zone 2",
+      "zone": "shared_living",
+      "status": "existing",
+      "position": {
+        "x": 0.66221,
+        "y": 0.59621
+      },
+      "footprint": {
+        "width": 0.13235,
+        "height": 0.14596
+      },
+      "rotation": 128.5,
+      "wgs84": {
+        "lat": 18.39751,
+        "lon": 110.018507
+      },
+      "panorama_id": "PANORAMA_014",
+      "panorama_ids": [
+        "PANORAMA_014",
+        "PANORAMA_012"
+      ],
+      "asset_path": "buildings/shared_living/building_student_living_02.png",
+      "position_confidence": "high",
+      "visual_weight": "cluster",
+      "is_cluster": true,
+      "building_count_verified": 6,
+      "building_count_note": "已核实：5栋学生宿舍楼 + 1栋学生食堂（720云全景官方解说 + OSM 学生食堂 way/1125998179）",
+      "architecture_summary": "规整平行的6层米白/浅灰现代条式宿舍组团，设连续玻璃护栏内退阳台，夹峙中央棕榈绿化景观轴，东角配套学生食堂。",
+      "scale_info": "总建筑面积约80,200㎡（5栋宿舍楼 + 1栋学生食堂，据720云全景官方解说核实）。",
+      "adjacent_buildings": [
+        "STUDENT_LIVING_01",
+        "TEACHING_BUILDING",
+        "CANTEEN_01",
+        "TEACHER_APARTMENT"
+      ],
+      "connected_roads": [
+        "明德大道",
+        "南湾路"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "TEACHER_APARTMENT",
+      "name": "教师公寓",
+      "name_en": "Faculty Apartments",
+      "zone": "shared_living",
+      "status": "existing",
+      "position": {
+        "x": 0.62751,
+        "y": 0.80645
+      },
+      "footprint": {
+        "width": 0.085,
+        "height": 0.068
+      },
+      "rotation": 48.0,
+      "wgs84": {
+        "lat": 18.3936,
+        "lon": 110.0176
+      },
+      "panorama_id": "PANORAMA_013",
+      "panorama_ids": [
+        "PANORAMA_013",
+        "PANORAMA_012"
+      ],
+      "asset_path": "buildings/shared_living/building_teacher_apartment.png",
+      "position_confidence": "medium",
+      "visual_weight": "cluster",
+      "is_cluster": true,
+      "building_count_verified": null,
+      "building_count_note": "示意组团：720云全景确认存在陶土橙色阶梯主楼（教师公寓二区）及相邻白色公寓楼，精确总栋数待园区总图进一步核实；坐标依据720云生活区鸟瞰(#12)+教师公寓(#13)+OSM南湾路空间三角定位推算。",
+      "architecture_summary": "6-11层退台式珊瑚陶土橙与米白横带公寓主楼（教师公寓二区1#），两侧邻接浅白色多层公寓楼，紧依南侧青翠山体。",
+      "scale_info": "一期单身教师公寓及教师公寓二区等组团；楼栋总数在公开资料中未完全披露，视觉呈现采用示意化组团表达。",
+      "adjacent_buildings": [
+        "STUDENT_LIVING_01",
+        "STUDENT_LIVING_02"
+      ],
+      "connected_roads": [
+        "南湾路"
+      ],
+      "source": [
+        "https://lsh.lsrmtzx.com/xinwen/show-46493.html",
+        "https://www.720yun.com/vr/5dejtgefzu6"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "INNOVATION_CENTER",
+      "name": "创新创业与产业孵化中心（黎安国际科创港）",
+      "name_en": "Innovation & Industry Incubation Center (Li'an Tech Harbor)",
+      "zone": "future_projects",
+      "status": "under_construction",
+      "position": {
+        "x": 0.39976,
+        "y": 0.66577
+      },
+      "footprint": {
+        "width": 0.15271,
+        "height": 0.21948
+      },
+      "rotation": 57.0,
+      "wgs84": {
+        "lat": 18.396217,
+        "lon": 110.011648
+      },
+      "panorama_id": null,
+      "panorama_ids": [],
+      "asset_path": "buildings/future_projects/building_innovation_center.png",
+      "position_confidence": "high",
+      "visual_weight": "future_overlay",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "规划与在建中的产教融合科创孵化载体（黎安国际科创港及二期‘一捺’板块，含中新国际海南技术转移中心、数字游民基地等）。",
+      "scale_info": "一期核心区内OSM已标注黎安国际科创港地块（421×452m，720云航拍可见现代在建建筑群）；二期‘一捺’科创港总规划范围约248.8公顷。",
+      "adjacent_buildings": [
+        "COLLEGE_UESTC",
+        "COLLEGE_CUC",
+        "ASSEMBLY_HALL"
+      ],
+      "connected_roads": [
+        "博学大道",
+        "思源大道",
+        "明德大道"
+      ],
+      "source": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=109.995,18.386,110.038,18.420",
+        "https://www.720yun.com/vr/5dejtgefzu6",
+        "https://www.study-hn.cn/parkSummaryInfo?code=parkIntroduction"
+      ],
+      "verified_at": "2026-12-03"
+    },
+    {
+      "building_id": "MINZU_PRACTICE_CENTER",
+      "name": "中央民族大学中外合作办学教学实践中心",
+      "name_en": "Minzu University Sino-Foreign Teaching Practice Center",
+      "zone": "future_projects",
+      "status": "unverified",
+      "position": {
+        "x": null,
+        "y": null
+      },
+      "footprint": {
+        "width": null,
+        "height": null
+      },
+      "rotation": null,
+      "wgs84": {
+        "lat": null,
+        "lon": null
+      },
+      "panorama_id": null,
+      "panorama_ids": [],
+      "asset_path": "buildings/future_projects/building_minzu_practice_center.png",
+      "position_confidence": "unverified",
+      "visual_weight": "future_unlocated",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "中央民族大学中外合作办学教学实践中心专项建设项目（概念占位模型，实际建筑方案及精确落位待官方公布）。",
+      "scale_info": "公开网络检索未获取到经核实的独立地块边界、建筑面积与专项债批复细目，状态标记为 unverified，坐标保留 null。",
+      "adjacent_buildings": [],
+      "connected_roads": [],
+      "source": [
+        "公开检索核实（中央民族大学官网/海南省重点项目检索，暂缺独立工程坐标与规模批文）"
+      ],
+      "verified_at": null
+    },
+    {
+      "building_id": "FTZ_LEGAL_CENTER_01",
+      "name": "自贸港涉外商事法务与知识产权教学实践中心（一期）",
+      "name_en": "FTZ Foreign-Related Commercial Law & IP Practice Center (Phase 1)",
+      "zone": "future_projects",
+      "status": "under_construction",
+      "position": {
+        "x": null,
+        "y": null
+      },
+      "footprint": {
+        "width": null,
+        "height": null
+      },
+      "rotation": null,
+      "wgs84": {
+        "lat": null,
+        "lon": null
+      },
+      "panorama_id": null,
+      "panorama_ids": [],
+      "asset_path": "buildings/future_projects/building_ftz_legal_center_01.png",
+      "position_confidence": "unverified",
+      "visual_weight": "future_unlocated",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "服务海南自贸港涉外法治与知识产权实践教学的综合实训建筑群（一期工程，已开展监理等公开招标；精确地块坐标未公开，采用概念占位模型）。",
+      "scale_info": "已公开一期工程监理/全过程咨询招标信息；具体地块经纬度及一期独立用地/建筑面积数据待官方施工总图核实，坐标保留 null。",
+      "adjacent_buildings": [],
+      "connected_roads": [],
+      "source": [
+        "公开招投标信息核实（自贸港涉外商事法务与知识产权教学实践中心一期监理招标）"
+      ],
+      "verified_at": null
+    },
+    {
+      "building_id": "FTZ_LEGAL_CENTER_02",
+      "name": "自贸港涉外商事法务与知识产权教学实践中心（二期）",
+      "name_en": "FTZ Foreign-Related Commercial Law & IP Practice Center (Phase 2)",
+      "zone": "future_projects",
+      "status": "approved",
+      "position": {
+        "x": null,
+        "y": null
+      },
+      "footprint": {
+        "width": null,
+        "height": null
+      },
+      "rotation": null,
+      "wgs84": {
+        "lat": null,
+        "lon": null
+      },
+      "panorama_id": null,
+      "panorama_ids": [],
+      "asset_path": "buildings/future_projects/building_ftz_legal_center_02.png",
+      "position_confidence": "unverified",
+      "visual_weight": "future_unlocated",
+      "is_cluster": false,
+      "building_count_verified": null,
+      "building_count_note": null,
+      "architecture_summary": "规划建设3栋教学与科研实验楼：4号楼（11F+B1，高51.4m，23,841.78㎡）、5号楼（4F，高20.8m，7,822.74㎡）、6号楼（5F+B1，9,134.17㎡），概念占位模型。",
+      "scale_info": "已核实规模：建设用地面积22,001.42㎡，总建筑面积48,054.38㎡（地上40,798.69㎡，地下7,255.69㎡），总投资约3.55亿元；精确地块坐标暂未公开，保留 null。",
+      "adjacent_buildings": [],
+      "connected_roads": [],
+      "source": [
+        "公开立项/批复信息核实（自贸港涉外商事法务与知识产权教学实践中心二期项目概况）"
+      ],
+      "verified_at": null
+    }
+  ]
+}

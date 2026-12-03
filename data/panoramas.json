@@ -1,0 +1,175 @@
+{
+  "projectName": "海南陵水黎安国际教育创新试验区",
+  "url": "https://www.720yun.com/vr/5dejtgefzu6",
+  "coverage": {
+    "configured_scenes": 22,
+    "visited_scenes": 22,
+    "runtime_loaded_scenes": 22,
+    "screenshot_files": 44,
+    "visually_verified_scenes": 0,
+    "full_sphere_verified_scenes": 0,
+    "hotspots": 141,
+    "declared_navigation_hotspots": 114,
+    "unique_directed_scene_pairs": 114,
+    "ui_verified_navigation_hotspots": 1,
+    "unresolved_destinations": 0,
+    "object_candidate_records": 46,
+    "verified_physical_objects": 0
+  },
+  "scenes": [
+    {
+      "id": "27335710",
+      "name": "高空鸟瞰",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335703",
+      "name": "图书馆外观",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27310152",
+      "name": "图书馆大门",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27310174",
+      "name": "图书馆室内",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335705",
+      "name": "公共实验楼",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335350",
+      "name": "中央民族大学",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335349",
+      "name": "北京体育大学",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335704",
+      "name": "综合体育中心外观",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335707",
+      "name": "游泳馆室内",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335706",
+      "name": "一号食堂",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335708",
+      "name": "公共实验楼",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335712",
+      "name": "生活区鸟瞰",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335711",
+      "name": "教师公寓",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335352",
+      "name": "学生生活2区",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335351",
+      "name": "学生生活1区",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335709",
+      "name": "公共教学楼",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335713",
+      "name": "滨海体育场",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335717",
+      "name": "教学区鸟瞰",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335353",
+      "name": "中国传媒大学",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335714",
+      "name": "学生会堂",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335715",
+      "name": "电子科技大学",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    },
+    {
+      "id": "27335716",
+      "name": "北京邮电大学",
+      "url": "https://www.720yun.com/vr/5dejtgefzu6",
+      "sceneUrl": null,
+      "verification": "configuration_and_menu_visit_runtime_checked"
+    }
+  ]
+}

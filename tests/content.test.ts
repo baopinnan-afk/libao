@@ -1,0 +1,13 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {editRecord,changeRecord,fields,isCurrent,type RecordContent} from '../core/content.ts';import type {Member} from '../core/workflow.ts';
+const editor:Member={userId:'e',parkId:'p',departmentId:'d',role:'editor'};const reviewer:Member={...editor,userId:'r',role:'reviewer'};
+const c:RecordContent={id:'x',parkId:'p',departmentId:'d',authorId:'e',status:'draft',version:1,title:'测试',body:'测试正文',source:'测试来源',audience:'测试对象',academicYear:'2026',validFrom:'2026-01-01T00:00:00Z',validUntil:'2027-01-01T00:00:00Z',originalText:'',contributors:['e'],approvedVersion:null,reviewerId:null};
+test('独立审核与绑定版本发布',()=>{const pending=changeRecord(c,'pending',editor);const approved=changeRecord(pending,'approved',reviewer);assert.equal(approved.approvedVersion,approved.version);assert.equal(changeRecord(approved,'published',reviewer,new Date('2026-05-01')).status,'published')});
+test('修订者即使升级审核角色仍不能自审',()=>{const edited=editRecord(c,c,{...editor,userId:'e2'});assert.throws(()=>changeRecord(changeRecord(edited,'pending',editor),'approved',{...reviewer,userId:'e2'}))});
+test('过期内容拒绝发布',()=>{const approved=changeRecord(changeRecord(c,'pending',editor),'approved',reviewer);assert.throws(()=>changeRecord(approved,'published',reviewer,new Date('2028-01-01')))});
+test('审批必须绑定版本',()=>{const approved=changeRecord(changeRecord(c,'pending',editor),'approved',reviewer);assert.throws(()=>changeRecord({...approved,version:99},'published',reviewer))});
+test('维护者不能归档发布内容',()=>assert.throws(()=>changeRecord({...c,status:'published'},'archived',editor)));
+test('跨部门修改被拒绝',()=>assert.throws(()=>editRecord(c,c,{...editor,departmentId:'other'})));
+test('平台管理员不能创建编辑业务内容',()=>assert.throws(()=>editRecord(c,c,{...editor,role:'platform_admin'})));
+test('来源与适用对象不可缺失',()=>{assert.throws(()=>fields.parse({...c,source:''}));assert.throws(()=>fields.parse({...c,audience:''}))});
+test('已发布与审批中内容不能原地编辑',()=>{assert.throws(()=>editRecord({...c,status:'published'},c,editor));assert.throws(()=>editRecord({...c,status:'approved'},c,editor))});
+test('有效期边界过滤',()=>{assert.equal(isCurrent({...c,status:'published'},new Date(c.validUntil!)),false);assert.equal(isCurrent({...c,status:'pending'},new Date('2026-05-01')),false)});

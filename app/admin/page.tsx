@@ -1,0 +1,5 @@
+import {auth,authConfigured,signIn,signOut} from '../../auth';
+import {database} from '../../core/database';
+import Workbench from './workbench';
+export const dynamic='force-dynamic';
+export default async function Admin(){if(!authConfigured||!process.env.DATABASE_URL)return <main><h1>LIBAO 官方工作台</h1><p>服务尚未配置，已关闭内容写入。需要 PostgreSQL、官方 OIDC 身份服务、应用来源与服务端认证密钥。不会使用演示身份冒充管理员。</p><a href="/">返回用户端</a></main>;const session=await auth();if(!session?.user?.id)return <main><h1>登录官方工作台</h1><form action={async()=>{'use server';await signIn('official',{redirectTo:'/admin'})}}><button>使用园区官方账号登录</button></form></main>;let memberships:{park_id:string;department_id:string|null;role:string;name:string}[]=[];try{memberships=(await database().query('SELECT m.park_id,m.department_id,m.role,p.name FROM memberships m JOIN parks p ON p.id=m.park_id WHERE principal=$1',[session.user.id])).rows}catch{return <main><h1>数据库暂时不可用</h1><p>请联系运维人员核查连接与迁移。</p></main>}return <main><form action={async()=>{'use server';await signOut({redirectTo:'/'})}}><button>退出登录</button></form><Workbench memberships={memberships}/></main>}
