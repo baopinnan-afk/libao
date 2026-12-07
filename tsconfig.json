@@ -32,7 +32,9 @@
     "**/*.ts",
     "**/*.tsx",
     ".next-living-validation/types/**/*.ts",
-    ".next-living-validation/dev/types/**/*.ts"
+    ".next-living-validation/dev/types/**/*.ts",
+    ".next-welcome-dev/types/**/*.ts",
+    ".next-welcome-dev/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

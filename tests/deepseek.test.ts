@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {generateGroundedAnswer} from '../core/deepseek.ts';
+const cards=[{id:'x',name:'测试',description:'候选',status:'built',notes:'',review:'待核验'}];
+test('disabled or missing key never invokes provider',async()=>{const fetcher=(async()=>{throw Error('must not call')}) as typeof fetch;assert.equal(await generateGroundedAnswer('x',cards,{enabled:false,key:'fake',fetcher}),null);assert.equal(await generateGroundedAnswer('x',cards,{enabled:true,fetcher}),null)});
+test('official endpoint uses bounded grounded context',async()=>{let called=false;const fetcher=(async(url,init)=>{called=true;assert.equal(url,'https://api.deepseek.com/chat/completions');const body=JSON.parse(init!.body as string);assert.equal(body.max_tokens,600);assert.equal(body.model,'deepseek-flash');assert.match(body.messages[0].content,/不得/);return Response.json({choices:[{message:{content:'候选资料回答'}}]})}) as typeof fetch;assert.equal(await generateGroundedAnswer('测试',cards,{enabled:true,key:'fake',fetcher}),'候选资料回答');assert.ok(called)});
+test('provider failure and invalid responses fall back',async()=>{for(const fetcher of [(async()=>Response.json({},{status:429})),(async()=>Response.json({})),(async()=>{throw Error('timeout')})])assert.equal(await generateGroundedAnswer('x',cards,{enabled:true,key:'fake',fetcher:fetcher as typeof fetch}),null)});

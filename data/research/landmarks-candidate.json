@@ -1,0 +1,3566 @@
+{
+ "meta": {
+  "zone": "海南陵水黎安国际教育创新试验区",
+  "bbox": [
+   109.99,
+   18.38,
+   110.04,
+   18.42
+  ],
+  "crs": "WGS84",
+  "generated_at": "2026-12-04",
+  "notes": "园区规划面积12.72km²、二期成片开发135.14公顷；OSM 一期核心区面约1.76km²。采集范围=园区一期核心区外扩500m（东侧华师黎安滨海学校西界距园区约465m，纳入并注明）。坐标统一WGS84：OSM 与 Esri World Imagery 均为WGS84，未使用高德GCJ-02/百度BD-09，故无转换。无公开坐标者 lon/lat=null 并给地块号或相对位置；坐标6位小数。"
+ },
+ "landmarks": [
+  {
+   "id": "lian-public-teaching-building",
+   "name": "公共教学楼",
+   "aliases": [
+    "公共教学楼（一期）"
+   ],
+   "status": "built",
+   "type": "academic",
+   "plot": "A-48-1/A-48-2",
+   "lon": 110.016925,
+   "lat": 18.399956,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.016925,
+     18.399956
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.017315,
+       18.399236
+      ],
+      [
+       110.017706,
+       18.39967
+      ],
+      [
+       110.016879,
+       18.400339
+      ],
+      [
+       110.016555,
+       18.400601
+      ],
+      [
+       110.016462,
+       18.400497
+      ],
+      [
+       110.016508,
+       18.40046
+      ],
+      [
+       110.01646,
+       18.400406
+      ],
+      [
+       110.016545,
+       18.400338
+      ],
+      [
+       110.016439,
+       18.400219
+      ],
+      [
+       110.01637,
+       18.400275
+      ],
+      [
+       110.01644,
+       18.400354
+      ],
+      [
+       110.016122,
+       18.400611
+      ],
+      [
+       110.015935,
+       18.400402
+      ],
+      [
+       110.016418,
+       18.400012
+      ],
+      [
+       110.016608,
+       18.400225
+      ],
+      [
+       110.0167,
+       18.40015
+      ],
+      [
+       110.016987,
+       18.399918
+      ],
+      [
+       110.016771,
+       18.399677
+      ],
+      [
+       110.017315,
+       18.399236
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1125998165 公共教学楼",
+     "url": "https://www.openstreetmap.org/way/1125998165",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "共享教学带核心，一期建面约2.1万㎡，2022年随首批校舍投用，多校共用。",
+   "interaction_hint": "公共教学楼，各校共享上课的主楼。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-public-lab-building",
+   "name": "公共实验楼",
+   "aliases": [
+    "公共实验楼（一期）",
+    "实验楼"
+   ],
+   "status": "built",
+   "type": "academic",
+   "plot": "A-37-1/A-38-1",
+   "lon": 110.018309,
+   "lat": 18.401477,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.018309,
+     18.401477
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.018052,
+       18.401321
+      ],
+      [
+       110.018081,
+       18.401349
+      ],
+      [
+       110.017968,
+       18.401451
+      ],
+      [
+       110.017859,
+       18.401549
+      ],
+      [
+       110.017841,
+       18.401529
+      ],
+      [
+       110.017808,
+       18.401559
+      ],
+      [
+       110.0178,
+       18.401551
+      ],
+      [
+       110.0177,
+       18.401644
+      ],
+      [
+       110.01771,
+       18.401654
+      ],
+      [
+       110.017595,
+       18.40176
+      ],
+      [
+       110.017715,
+       18.401876
+      ],
+      [
+       110.017827,
+       18.401769
+      ],
+      [
+       110.017936,
+       18.401876
+      ],
+      [
+       110.017572,
+       18.4022
+      ],
+      [
+       110.017651,
+       18.402277
+      ],
+      [
+       110.017641,
+       18.402286
+      ],
+      [
+       110.017741,
+       18.402384
+      ],
+      [
+       110.01821,
+       18.401953
+      ],
+      [
+       110.018001,
+       18.401712
+      ],
+      [
+       110.018122,
+       18.401602
+      ],
+      [
+       110.018234,
+       18.401502
+      ],
+      [
+       110.018326,
+       18.401422
+      ],
+      [
+       110.018566,
+       18.401659
+      ],
+      [
+       110.018793,
+       18.401468
+      ],
+      [
+       110.018761,
+       18.401438
+      ],
+      [
+       110.019077,
+       18.401151
+      ],
+      [
+       110.018675,
+       18.400753
+      ],
+      [
+       110.018052,
+       18.401321
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1125998166 公共实验楼",
+     "url": "https://www.openstreetmap.org/way/1125998166",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "共享实验教学建筑，一期建面约2.1万㎡，与公共教学楼同属共享带。",
+   "interaction_hint": "公共实验楼，理工实验课集中地。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-stadium",
+   "name": "体育场",
+   "aliases": [
+    "万人体育场",
+    "露天体育场",
+    "滨海体育场"
+   ],
+   "status": "built",
+   "type": "sports",
+   "plot": "A-89",
+   "lon": 110.013328,
+   "lat": 18.401211,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.013328,
+     18.401211
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.01225,
+       18.400745
+      ],
+      [
+       110.012862,
+       18.40228
+      ],
+      [
+       110.013122,
+       18.402377
+      ],
+      [
+       110.013388,
+       18.40241
+      ],
+      [
+       110.013592,
+       18.40239
+      ],
+      [
+       110.013774,
+       18.402323
+      ],
+      [
+       110.013932,
+       18.402247
+      ],
+      [
+       110.014055,
+       18.402122
+      ],
+      [
+       110.014149,
+       18.401939
+      ],
+      [
+       110.014179,
+       18.401822
+      ],
+      [
+       110.014342,
+       18.400819
+      ],
+      [
+       110.013363,
+       18.399967
+      ],
+      [
+       110.013133,
+       18.400135
+      ],
+      [
+       110.012993,
+       18.400198
+      ],
+      [
+       110.012749,
+       18.400252
+      ],
+      [
+       110.012553,
+       18.400292
+      ],
+      [
+       110.012384,
+       18.400308
+      ],
+      [
+       110.01225,
+       18.400745
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1125998153 体育场",
+     "url": "https://www.openstreetmap.org/way/1125998153",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "海南日报：游泳馆、万人体育场、多功能礼堂等高标准场馆（2025-12-30）",
+     "url": "https://jgdj.hainan.gov.cn/index/index/ninfo?nxuh=22222&&one_type_id=31",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "临湖露天体育场，官方称“万人体育场”，控规“一心”两大地标之一。",
+   "interaction_hint": "体育场，跑步与运动会场地，靠海一侧。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-library-learning-center",
+   "name": "图书馆（暨国际学习中心）",
+   "aliases": [
+    "图书馆",
+    "国际学习中心",
+    "Learning Center",
+    "灯塔图书馆"
+   ],
+   "status": "built",
+   "type": "library",
+   "plot": "A-88",
+   "lon": 110.014761,
+   "lat": 18.403016,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.014761,
+     18.403016
+    ]
+   },
+   "footprint": null,
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1125998155 图书馆（OSM 5个相连way之一）",
+     "url": "https://www.openstreetmap.org/way/1125998155",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区图书馆正式开馆（人民网海南，2024-04-23）",
+     "url": "http://hi.people.com.cn/n2/2024/0423/c228872-40821145.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    },
+    {
+     "title": "图书馆（暨国际学习中心）已封顶，一期8个项目加速推进（海南省政府网，2022-06-08）",
+     "url": "https://www.hainan.gov.cn/hainan/sxian/202206/4f2d74d402184463b2831192160d4132.shtml",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区最高地标，主楼19层、裙房4层，2024-04-23开馆，建面8万余㎡。",
+   "interaction_hint": "图书馆兼国际学习中心，19层灯塔，可自习借阅。",
+   "notes": "OSM 拆为5个way（1125998154~1125998158），此处取5个质心均值；整体范围 110.0141~110.0152, 18.4024~18.4039。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-canteen-1",
+   "name": "1号食堂",
+   "aliases": [
+    "1#学生食堂",
+    "一号食堂",
+    "一食堂"
+   ],
+   "status": "built",
+   "type": "dining",
+   "plot": "A-38-2",
+   "lon": 110.020121,
+   "lat": 18.401848,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.020121,
+     18.401848
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.019783,
+       18.401786
+      ],
+      [
+       110.019736,
+       18.40182
+      ],
+      [
+       110.020001,
+       18.402145
+      ],
+      [
+       110.020127,
+       18.402053
+      ],
+      [
+       110.02053,
+       18.401757
+      ],
+      [
+       110.020433,
+       18.401637
+      ],
+      [
+       110.020393,
+       18.401666
+      ],
+      [
+       110.02022,
+       18.401647
+      ],
+      [
+       110.020186,
+       18.401605
+      ],
+      [
+       110.019854,
+       18.401848
+      ],
+      [
+       110.019841,
+       18.401857
+      ],
+      [
+       110.019783,
+       18.401786
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487854 1号食堂",
+     "url": "https://www.openstreetmap.org/way/1223487854",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "启动区学生食堂，用地7480㎡、建面约3556㎡，2022年随一期投用。",
+   "interaction_hint": "1号食堂，紧邻公共教学楼。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-sports-complex",
+   "name": "综合体育中心",
+   "aliases": [
+    "体育馆",
+    "游泳馆"
+   ],
+   "status": "built",
+   "type": "sports",
+   "plot": "A-33/A-35",
+   "lon": 110.020767,
+   "lat": 18.403337,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.020767,
+     18.403337
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.019443,
+       18.402898
+      ],
+      [
+       110.020707,
+       18.401984
+      ],
+      [
+       110.020968,
+       18.402012
+      ],
+      [
+       110.022203,
+       18.403774
+      ],
+      [
+       110.020637,
+       18.404743
+      ],
+      [
+       110.019395,
+       18.403051
+      ],
+      [
+       110.019443,
+       18.402898
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487855 综合体育中心",
+     "url": "https://www.openstreetmap.org/way/1223487855",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "室内体育馆与游泳馆合建，2026年列入19个已投用项目。",
+   "interaction_hint": "综合体育中心，游泳馆与室内球馆。",
+   "notes": "OSM 面约4.9万㎡，与修规A-33游泳馆23998㎡+A-35体育馆25043㎡合计吻合。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-hall",
+   "name": "会堂",
+   "aliases": [
+    "多功能礼堂",
+    "大礼堂",
+    "学生会堂"
+   ],
+   "status": "built",
+   "type": "culture",
+   "plot": "A-60",
+   "lon": 110.01416,
+   "lat": 18.395991,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.01416,
+     18.395991
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.01442,
+       18.396023
+      ],
+      [
+       110.014244,
+       18.396215
+      ],
+      [
+       110.014102,
+       18.39627
+      ],
+      [
+       110.01396,
+       18.396274
+      ],
+      [
+       110.013853,
+       18.396201
+      ],
+      [
+       110.013826,
+       18.396059
+      ],
+      [
+       110.013884,
+       18.395968
+      ],
+      [
+       110.013983,
+       18.395834
+      ],
+      [
+       110.014152,
+       18.395713
+      ],
+      [
+       110.014298,
+       18.395692
+      ],
+      [
+       110.014432,
+       18.395754
+      ],
+      [
+       110.014455,
+       18.395866
+      ],
+      [
+       110.01442,
+       18.396023
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487864 会堂",
+     "url": "https://www.openstreetmap.org/way/1223487864",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "会堂、大学生活动中心、健体走廊竣工结算复核比选公告（2026-11-02）",
+     "url": "https://www.lvhuazhaobiao.com/news-d0f0943c3f8594b2b6a35c6520c35547/",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "园区会堂，用地9350㎡、建面8438㎡，含舞台/观众厅/排演厅，已完成结算初审。",
+   "interaction_hint": "会堂，开学典礼与大型演出场地。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-dorm-zone-1",
+   "name": "学生生活一区",
+   "aliases": [
+    "宿舍一区",
+    "学生宿舍一区"
+   ],
+   "status": "built",
+   "type": "dormitory",
+   "plot": "A-56",
+   "lon": 110.016526,
+   "lat": 18.395748,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.016526,
+     18.395748
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.016682,
+       18.39723
+      ],
+      [
+       110.016885,
+       18.397213
+      ],
+      [
+       110.017949,
+       18.396152
+      ],
+      [
+       110.017904,
+       18.395939
+      ],
+      [
+       110.017452,
+       18.395626
+      ],
+      [
+       110.017167,
+       18.395232
+      ],
+      [
+       110.016775,
+       18.39408
+      ],
+      [
+       110.016479,
+       18.394047
+      ],
+      [
+       110.015124,
+       18.395709
+      ],
+      [
+       110.015154,
+       18.395919
+      ],
+      [
+       110.016682,
+       18.39723
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487858 学生生活一区",
+     "url": "https://www.openstreetmap.org/way/1223487858",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "书院制宿舍组团，用地约5.4万㎡，含食堂等生活配套。",
+   "interaction_hint": "学生生活一区，宿舍与配套。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-dorm-zone-2",
+   "name": "学生生活二区",
+   "aliases": [
+    "宿舍二区",
+    "学生宿舍二区"
+   ],
+   "status": "built",
+   "type": "dormitory",
+   "plot": "A-52",
+   "lon": 110.01858,
+   "lat": 18.397618,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.01858,
+     18.397618
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.017019,
+       18.397375
+      ],
+      [
+       110.017037,
+       18.397538
+      ],
+      [
+       110.018637,
+       18.39897
+      ],
+      [
+       110.018818,
+       18.398941
+      ],
+      [
+       110.020477,
+       18.397597
+      ],
+      [
+       110.020138,
+       18.397499
+      ],
+      [
+       110.019578,
+       18.397284
+      ],
+      [
+       110.018258,
+       18.396255
+      ],
+      [
+       110.01809,
+       18.39627
+      ],
+      [
+       110.017019,
+       18.397375
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487857 学生生活二区",
+     "url": "https://www.openstreetmap.org/way/1223487857",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "第二宿舍组团，用地约5.6万㎡，紧邻公共教学楼南侧。",
+   "interaction_hint": "学生生活二区。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-canteen-central",
+   "name": "学生食堂（园区中部）",
+   "aliases": [
+    "学生餐厅"
+   ],
+   "status": "built",
+   "type": "dining",
+   "plot": null,
+   "lon": 110.019881,
+   "lat": 18.397662,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.019881,
+     18.397662
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.019665,
+       18.397423
+      ],
+      [
+       110.019834,
+       18.397467
+      ],
+      [
+       110.019995,
+       18.397528
+      ],
+      [
+       110.020189,
+       18.397715
+      ],
+      [
+       110.019939,
+       18.397923
+      ],
+      [
+       110.019906,
+       18.397888
+      ],
+      [
+       110.019888,
+       18.397907
+      ],
+      [
+       110.019676,
+       18.397722
+      ],
+      [
+       110.01969,
+       18.397705
+      ],
+      [
+       110.019532,
+       18.397566
+      ],
+      [
+       110.019665,
+       18.397423
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1125998179 学生食堂（园区中部）",
+     "url": "https://www.openstreetmap.org/way/1125998179",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区中部学生食堂，OSM 标注“学生食堂”，地块编号未公开。",
+   "interaction_hint": "园区中部的学生食堂。",
+   "notes": "OSM 名称仅“学生食堂”，与“二号食堂”“1号食堂”是否同栋均无证据，未合并。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-cuc",
+   "name": "中国传媒大学海南国际学院",
+   "aliases": [
+    "中传海南国际学院",
+    "CUC海南国际学院"
+   ],
+   "status": "built",
+   "type": "academic",
+   "plot": null,
+   "lon": 110.013957,
+   "lat": 18.399063,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.013957,
+     18.399063
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.015191,
+       18.398863
+      ],
+      [
+       110.013995,
+       18.400023
+      ],
+      [
+       110.012868,
+       18.399012
+      ],
+      [
+       110.012814,
+       18.398863
+      ],
+      [
+       110.013332,
+       18.39823
+      ],
+      [
+       110.014068,
+       18.398892
+      ],
+      [
+       110.014577,
+       18.398321
+      ],
+      [
+       110.015191,
+       18.398863
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487863 中国传媒大学海南国际学院",
+     "url": "https://www.openstreetmap.org/way/1223487863",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "中国传媒大学海南国际学院一期专享楼2023-09投用（澎湃，2026-05-18）",
+     "url": "https://www.thepaper.cn/newsDetail_forward_33196469",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "中传一期专享楼A/B/C三栋，建面2.5万㎡，2023-09启用，园区首所启用专享楼高校。",
+   "interaction_hint": "中国传媒大学海南国际学院，传媒与数字媒体教学。",
+   "notes": "2021-10开工、2023-09投用；专享楼二期在东北侧扩建（见 lian-cuc-phase2）。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-muc",
+   "name": "中央民族大学海南国际学院",
+   "aliases": [
+    "民大海南国际学院",
+    "MUC海南国际学院"
+   ],
+   "status": "built",
+   "type": "academic",
+   "plot": null,
+   "lon": 110.017401,
+   "lat": 18.403046,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.017401,
+     18.403046
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.017126,
+       18.402079
+      ],
+      [
+       110.016557,
+       18.402554
+      ],
+      [
+       110.016539,
+       18.402658
+      ],
+      [
+       110.01753,
+       18.40391
+      ],
+      [
+       110.017705,
+       18.403929
+      ],
+      [
+       110.018322,
+       18.403478
+      ],
+      [
+       110.017126,
+       18.402079
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487861 中央民族大学海南国际学院",
+     "url": "https://www.openstreetmap.org/way/1223487861",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "民大海南国际学院，2023-09开学，5专业约870名在校生。",
+   "interaction_hint": "中央民族大学海南国际学院。",
+   "notes": "未见“民大专享楼”封顶/启用报道，OSM 面为学院办学街区。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-bsu",
+   "name": "北京体育大学海南国际学院",
+   "aliases": [
+    "北体大海南国际学院",
+    "BSU海南国际学院"
+   ],
+   "status": "built",
+   "type": "academic",
+   "plot": null,
+   "lon": 110.019074,
+   "lat": 18.404129,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.019074,
+     18.404129
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.017824,
+       18.4041
+      ],
+      [
+       110.018469,
+       18.404913
+      ],
+      [
+       110.01926,
+       18.404339
+      ],
+      [
+       110.019786,
+       18.405011
+      ],
+      [
+       110.020342,
+       18.404685
+      ],
+      [
+       110.019298,
+       18.403185
+      ],
+      [
+       110.019141,
+       18.403154
+      ],
+      [
+       110.017824,
+       18.4041
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487862 北京体育大学海南国际学院",
+     "url": "https://www.openstreetmap.org/way/1223487862",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "北体大海南国际学院，与加拿大阿尔伯塔大学合办国内首个体育类中外合作办学机构。",
+   "interaction_hint": "北京体育大学海南国际学院。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-bupt",
+   "name": "北京邮电大学玛丽女王海南学院",
+   "aliases": [
+    "北邮海南国际学院",
+    "玛丽女王海南学院",
+    "北邮专享楼"
+   ],
+   "status": "built",
+   "type": "academic",
+   "plot": null,
+   "lon": 110.006882,
+   "lat": 18.394144,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.006882,
+     18.394144
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.007067,
+       18.395223
+      ],
+      [
+       110.008011,
+       18.393737
+      ],
+      [
+       110.006692,
+       18.393096
+      ],
+      [
+       110.006579,
+       18.393131
+      ],
+      [
+       110.005849,
+       18.394516
+      ],
+      [
+       110.005855,
+       18.394628
+      ],
+      [
+       110.007067,
+       18.395223
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1581708925 北京邮电大学玛丽女王海南学院",
+     "url": "https://www.openstreetmap.org/way/1581708925",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "北邮与伦敦玛丽女王大学合办，2022年首届招生，专享楼已启用。",
+   "interaction_hint": "北邮玛丽女王海南学院，信息与通信方向。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-uestc",
+   "name": "电子科技大学格拉斯哥海南学院",
+   "aliases": [
+    "电子科大海南国际学院",
+    "格拉斯哥海南学院"
+   ],
+   "status": "built",
+   "type": "academic",
+   "plot": null,
+   "lon": 110.009339,
+   "lat": 18.395988,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.009339,
+     18.395988
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.008725,
+       18.395096
+      ],
+      [
+       110.009578,
+       18.395666
+      ],
+      [
+       110.009873,
+       18.39563
+      ],
+      [
+       110.010463,
+       18.395982
+      ],
+      [
+       110.009873,
+       18.396791
+      ],
+      [
+       110.009723,
+       18.396832
+      ],
+      [
+       110.008333,
+       18.395951
+      ],
+      [
+       110.00828,
+       18.395804
+      ],
+      [
+       110.008725,
+       18.395096
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1581708926 电子科技大学格拉斯哥海南学院",
+     "url": "https://www.openstreetmap.org/way/1581708926",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "电子科技大学海南校区专享楼（一期）封顶仪式（2024-04-11）",
+     "url": "https://gla-hn.uestc.edu.cn/info/1003/3002.htm",
+     "accessed": "2026-12-04",
+     "type": "official"
+    }
+   ],
+   "description": "电子科大与格拉斯哥大学合办，已招收4届640余人；一期专享楼2024年封顶（在建）。",
+   "interaction_hint": "电子科技大学格拉斯哥海南学院。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-hznu-lianhai",
+   "name": "华中师范大学黎安滨海学校",
+   "aliases": [
+    "华中师大黎安滨海学校",
+    "黎安滨海学校"
+   ],
+   "status": "built",
+   "type": "k12",
+   "plot": null,
+   "lon": 110.028876,
+   "lat": 18.400457,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.028876,
+     18.400457
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.028835,
+       18.40228
+      ],
+      [
+       110.029561,
+       18.401846
+      ],
+      [
+       110.029736,
+       18.401613
+      ],
+      [
+       110.029864,
+       18.401376
+      ],
+      [
+       110.030081,
+       18.400865
+      ],
+      [
+       110.03009,
+       18.399763
+      ],
+      [
+       110.029953,
+       18.39919
+      ],
+      [
+       110.029788,
+       18.399132
+      ],
+      [
+       110.02884,
+       18.399226
+      ],
+      [
+       110.028174,
+       18.399338
+      ],
+      [
+       110.027589,
+       18.399477
+      ],
+      [
+       110.027325,
+       18.399638
+      ],
+      [
+       110.027153,
+       18.399786
+      ],
+      [
+       110.028835,
+       18.40228
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487868 华中师范大学黎安滨海学校",
+     "url": "https://www.openstreetmap.org/way/1223487868",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "华中师范大学黎安滨海学校（陵水县政府，2024-05-14）",
+     "url": "http://lingshui.hainan.gov.cn/zwzt/ggqsydwxxgk/ywjy/202405/t20240514_3663173_mo.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "公办九年一贯制学校，94亩，2023-09开学，位于海湾路。",
+   "interaction_hint": "华中师大黎安滨海学校，公办九年一贯制。",
+   "notes": "位于园区一期边界以东约600m，西边界距园区约465m，落在500m缓冲带边缘（例外，已注明）。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-police",
+   "name": "黎安国际教育创新试验区派出所",
+   "aliases": [
+    "试验区派出所"
+   ],
+   "status": "built",
+   "type": "service",
+   "plot": null,
+   "lon": 110.023311,
+   "lat": 18.406247,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.023311,
+     18.406247
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.023566,
+       18.405861
+      ],
+      [
+       110.022826,
+       18.40627
+      ],
+      [
+       110.023099,
+       18.406616
+      ],
+      [
+       110.023789,
+       18.406267
+      ],
+      [
+       110.023566,
+       18.405861
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1581708916 黎安国际教育创新试验区派出所",
+     "url": "https://www.openstreetmap.org/way/1581708916",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区公安派出所，位于东北侧明德大道旁。",
+   "interaction_hint": "试验区派出所。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-hospital",
+   "name": "黎安国际教育创新试验区校区医院",
+   "aliases": [
+    "校区医院",
+    "试验区医院"
+   ],
+   "status": "built",
+   "type": "service",
+   "plot": null,
+   "lon": 110.023486,
+   "lat": 18.407287,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.023486,
+     18.407287
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.022844,
+       18.407357
+      ],
+      [
+       110.023047,
+       18.407708
+      ],
+      [
+       110.024089,
+       18.407264
+      ],
+      [
+       110.023886,
+       18.406843
+      ],
+      [
+       110.022844,
+       18.407357
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1581708917 黎安国际教育创新试验区校区医院",
+     "url": "https://www.openstreetmap.org/way/1581708917",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区配套医院，东北侧，修规对应A-21医院地块。",
+   "interaction_hint": "校区医院。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-energy-station",
+   "name": "国电投（陵水）智慧能源有限公司",
+   "aliases": [
+    "区域能源站",
+    "综合能源站"
+   ],
+   "status": "built",
+   "type": "infrastructure",
+   "plot": "A-84",
+   "lon": 110.023981,
+   "lat": 18.398597,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.023981,
+     18.398597
+    ]
+   },
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.023971,
+       18.399642
+      ],
+      [
+       110.023055,
+       18.398809
+      ],
+      [
+       110.022192,
+       18.398625
+      ],
+      [
+       110.021607,
+       18.398151
+      ],
+      [
+       110.022296,
+       18.397667
+      ],
+      [
+       110.02306,
+       18.397497
+      ],
+      [
+       110.024037,
+       18.397533
+      ],
+      [
+       110.024919,
+       18.39794
+      ],
+      [
+       110.025882,
+       18.398755
+      ],
+      [
+       110.026059,
+       18.399048
+      ],
+      [
+       110.02437,
+       18.400168
+      ],
+      [
+       110.023971,
+       18.399642
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1223487867 国电投（陵水）智慧能源有限公司",
+     "url": "https://www.openstreetmap.org/way/1223487867",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区综合能源站，承担集中供冷与区域能源保障。",
+   "interaction_hint": "园区能源站，集中供冷来源。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-bus-stop-west",
+   "name": "试验区公交站（西）",
+   "aliases": [
+    "试验区公交站"
+   ],
+   "status": "built",
+   "type": "service",
+   "plot": null,
+   "lon": 110.019294,
+   "lat": 18.396413,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.019294,
+     18.396413
+    ]
+   },
+   "footprint": null,
+   "sources": [
+    {
+     "title": "OpenStreetMap node 11348834665 试验区公交站（西）",
+     "url": "https://www.openstreetmap.org/node/11348834665",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    }
+   ],
+   "description": "园区公交停靠站，站名“试验区”，双向两站台。",
+   "interaction_hint": "试验区公交站，进出园区公交点。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-bus-stop-east",
+   "name": "试验区公交站（东）",
+   "aliases": [
+    "试验区公交站"
+   ],
+   "status": "built",
+   "type": "service",
+   "plot": null,
+   "lon": 110.019391,
+   "lat": 18.396972,
+   "coord_source": "OSM",
+   "coord_confidence": "high",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.019391,
+     18.396972
+    ]
+   },
+   "footprint": null,
+   "sources": [
+    {
+     "title": "OpenStreetMap node 11348834666 试验区公交站（东）",
+     "url": "https://www.openstreetmap.org/node/11348834666",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    }
+   ],
+   "description": "园区公交停靠站，站名“试验区”，双向两站台。",
+   "interaction_hint": "试验区公交站，进出园区公交点。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-culture-sports-center",
+   "name": "学生文体中心",
+   "aliases": [
+    "文体中心",
+    "文体馆",
+    "学生文体中心建设项目"
+   ],
+   "status": "under_construction",
+   "type": "sports",
+   "plot": "A-80",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "学生文体中心建设项目文体馆主体结构封顶（中国能建湖南火电，2025-09-22）",
+     "url": "http://www.hpcc.ceec.net.cn/art/2025/9/23/art_6915_2534216.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    },
+    {
+     "title": "文体中心建设项目（监理）招标公告（2024-09-12）",
+     "url": "https://ggzy.hainan.gov.cn/ggzy/ggzy/jgzbgg/230083.jhtml",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "A-80地块文体综合体，总建面5.2万㎡；文体馆2025-09封顶，计划2026年竣工投用。",
+   "interaction_hint": "在建的学生文体中心，含文体馆与室外运动场。",
+   "notes": "招标载明用地41913.56㎡、总建面52014㎡，与修规A-80（41914㎡）一致。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-intl-youth-base",
+   "name": "配套国际青年文化基地",
+   "aliases": [
+    "国际青年文化基地"
+   ],
+   "status": "under_construction",
+   "type": "culture",
+   "plot": "A-85东侧",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "配套国际青年文化基地项目EPC总承包招标（2026-09-02，A-85地块东侧）",
+     "url": "https://ggzy.hainan.gov.cn/ggzyjy/jyxx/003001/003001002/20260902/2c9a7082a047cf2a01a05cf19210538b.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "A-85地块东侧，含国际青年及留学生宿舍、文化交流中心、基地食堂，建面14.1万㎡。",
+   "interaction_hint": "在建的国际青年文化基地，留学生宿舍与交流中心。",
+   "notes": "用地49758.91㎡、建面141486.87㎡，计划2026-09-28开工、2029-03-16竣工。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-blcu",
+   "name": "北京语言大学海南国际学院专享楼",
+   "aliases": [
+    "北语专享楼",
+    "北语教学科研楼"
+   ],
+   "status": "under_construction",
+   "type": "academic",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "北京语言大学海南国际学院教学科研楼开工奠基（2024-10）",
+     "url": "https://news.blcu.edu.cn/info/1011/27568.htm",
+     "accessed": "2026-12-04",
+     "type": "official"
+    },
+    {
+     "title": "北京语言大学专享楼封顶仪式（2025-09-30）",
+     "url": "https://news.blcu.edu.cn/info/1011/30868.htm",
+     "accessed": "2026-12-04",
+     "type": "official"
+    }
+   ],
+   "description": "北语专享楼（教学科研楼）三栋，2024-10开工、2025-09-22封顶，含中美国际健康学院等。",
+   "interaction_hint": "北京语言大学专享楼，封顶后进入装修。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-cuc-phase2",
+   "name": "中国传媒大学海南国际学院专享楼二期",
+   "aliases": [
+    "中传专享楼二期",
+    "电竞馆"
+   ],
+   "status": "under_construction",
+   "type": "academic",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "中国传媒大学海南国际学院专享楼二期主体结构封顶（2025-09-16）",
+     "url": "https://hainan.cuc.edu.cn/2025/0916/c8811a260012/page.htm",
+     "accessed": "2026-12-04",
+     "type": "official"
+    }
+   ],
+   "description": "中传二期专享楼，用地3.5万㎡、建面3.9万㎡，2025-09-09封顶，含电竞馆与重点实验室。",
+   "interaction_hint": "中传专享楼二期，在建电竞馆。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-uestc-phase1",
+   "name": "电子科技大学海南国际学院（一期）",
+   "aliases": [
+    "成电专享楼"
+   ],
+   "status": "under_construction",
+   "type": "academic",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "电子科技大学海南校区专享楼（一期）封顶仪式（2024-04-11）",
+     "url": "https://gla-hn.uestc.edu.cn/info/1003/3002.htm",
+     "accessed": "2026-12-04",
+     "type": "official"
+    },
+    {
+     "title": "成都电子科大格拉斯哥学院：专享楼建设进展",
+     "url": "https://news.uestc.edu.cn/info/1261/43234.htm",
+     "accessed": "2026-12-04",
+     "type": "official"
+    }
+   ],
+   "description": "电子科大一期专享楼，投资1.7亿、建面24972㎡，2024-04-11封顶，2026年仍处投用前阶段。",
+   "interaction_hint": "电子科大一期专享楼，已封顶。",
+   "notes": "2026-06发布会仍表述“专享楼投入使用后”，故不标 built。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-canteen-2",
+   "name": "二号食堂",
+   "aliases": [
+    "二号学生食堂",
+    "2号食堂"
+   ],
+   "status": "under_construction",
+   "type": "dining",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "二号学生食堂项目（剩余工程量）招标计划（2026-04-07）",
+     "url": "https://ggzy.hainan.gov.cn/ggzyjy/jyxx/003001/003001001/20260407/d42fbddd-2a07-44b2-90c4-5d9e05bab486.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "二号食堂项目招标计划（2024-04-11，用地8656㎡）",
+     "url": "https://ggzy.hainan.gov.cn/ggzy/ggzy/jsqtgg/214274.jhtml",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "二号学生食堂，用地8656㎡、建面9784㎡；2026-04发布“剩余工程量”招标，处于收尾。",
+   "interaction_hint": "二号食堂，2026年在做剩余工程。",
+   "notes": "“剩余工程量”表明主体已成；无投用报道，位置未公开。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-dorm-zone-3",
+   "name": "学生生活三区",
+   "aliases": [
+    "宿舍三区"
+   ],
+   "status": "under_construction",
+   "type": "dormitory",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "学生生活三区项目招标信息",
+     "url": "https://www.qianlima.com/bid-550420040.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "第三学生生活区，2026年“即将竣工”，确保2026年秋季学期投用。",
+   "interaction_hint": "学生生活三区，2026秋投用。",
+   "notes": "",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-jingying-k12",
+   "name": "陵水县精英外国语高级中学",
+   "aliases": [
+    "精英外国语高级中学",
+    "JIA",
+    "试验区K12学校"
+   ],
+   "status": "built",
+   "type": "k12",
+   "plot": "A-17",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "南国都市报：陵水县精英外国语高级中学首招高一156人、招生代码1218（2026-07-14）",
+     "url": "https://szb.ngdsb.cn/html/2026-07/14/content_58869_19702050.htm",
+     "accessed": "2026-12-04",
+     "type": "news"
+    },
+    {
+     "title": "陵水融媒体：试验区首个K12民办国际学校2026年9月开学（2026-04）",
+     "url": "https://lsh.lsrmtzx.com/xinwen/show-48478.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "民办国际化学校，占地93亩、建面近8.7万㎡，2026-09首招高一156人（招生代码1218）。",
+   "interaction_hint": "精英外国语高级中学，民办国际高中。",
+   "notes": "“K12”为宣传口径，2026年实际只办高中；小初由陵水县精英外国语学校托管（另一校区）。未见开学典礼报道，按招生录取判定已开学。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-intl-service-center",
+   "name": "中外合作办学综合服务中心",
+   "aliases": [
+    "综合服务中心",
+    "A-28综合服务中心"
+   ],
+   "status": "under_construction",
+   "type": "admin",
+   "plot": "A-28",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "中外合作办学综合服务中心项目（A-28地块，主体施工）工程信息（2025-07-15）",
+     "url": "http://gc.buildnet.cn/Home/ProjectDetail/2025-07-15/67582896",
+     "accessed": "2026-12-04",
+     "type": "poi"
+    },
+    {
+     "title": "2025年海南省政府专项债券资金调整—中外合作办学综合服务中心财务评价报告",
+     "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/BOND/2025/2025-10/2025-10-11/23454170.PDF",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "A-28地块8层综合服务中心，2025年已进入主体施工。",
+   "interaction_hint": "中外合作办学综合服务中心，办事大厅。",
+   "notes": "修规A-28原为“科研综合楼”（24901㎡/29881㎡），功能已调整。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-smart-mfg",
+   "name": "自贸港智能制造与数字工程教学实践中心",
+   "aliases": [
+    "智能制造教学实践中心",
+    "数字工程教学实践中心"
+   ],
+   "status": "planned",
+   "type": "academic",
+   "plot": "A-19南侧",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "自贸港智能制造与数字工程教学实践中心项目（施工）招标公告（2026-11-19）",
+     "url": "https://ggzy.hainan.gov.cn/ggzy/ggzy/jgzbgg/297879.jhtml",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "智能制造项目招标计划（2026-10-09，附件署名天津大学）",
+     "url": "http://202.100.246.130:8081/ggzyjy/jyxx/003001/003001001/20261009/4d06b668-6752-4876-b80c-0b4ac58d6a74.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "国有土地划拨用地批前公示 陵自然资告字[2026]85号（宗地2026028）",
+     "url": "https://landchina.mnr.gov.cn/land/cjgs/hbgd/202611/t20261110_10358771.htm",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "A-19地块南侧，用地22699㎡、建面3.36万㎡；2026-11施工招标，12-10开标。",
+   "interaction_hint": "智能制造教学实践中心，2026年底招标。",
+   "notes": "土地划拨宗地2026028（2.269327公顷）对应本项目；招标计划附件署“天津大学”。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-geo-materials",
+   "name": "地质资源工程与材料科学教学实践中心",
+   "aliases": [
+    "地质资源中心",
+    "材料科学教学实践中心"
+   ],
+   "status": "planned",
+   "type": "academic",
+   "plot": "A-20",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "地质资源工程与材料科学教学实践中心项目（施工）招标公告（2026-06-26）",
+     "url": "https://ggzy.hainan.gov.cn/ggzyjy/jyxx/003001/003001002/20260626/2c9a70829eeec1e7019f02f1681e60c6.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "A-20地块，用地41102㎡、建面5.87万㎡；2026-06施工招标，工期720天。",
+   "interaction_hint": "地质资源与材料科学教学实践中心，A-20地块。",
+   "notes": "与2020修规冲突（A-20原为G1公园绿地19699㎡），地块已调整，以2026招标为准；或为中国地质大学（北京）载体（推断）。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-edu-industry-support",
+   "name": "一期教育产业基础配套项目",
+   "aliases": [
+    "教育产业基础配套"
+   ],
+   "status": "planned",
+   "type": "service",
+   "plot": "A-02-02",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "一期教育产业基础配套项目（设计）招标公告（2026-09-23，A-02-02地块）",
+     "url": "https://ggzy.hainan.gov.cn/ggzyjy/jyxx/003001/003001002/20260923/2c9a7082a0900e6401a0cd54bf446117.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "北侧门户、临近旗镇广场，宗地2025-15，建面约6.7万㎡，含数字文化综合体。",
+   "interaction_hint": "北门旁的教育产业基础配套，设计招标阶段。",
+   "notes": "2026-09设计招标；用地编码A-02-02、宗地编号2025-15。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-kindergarten",
+   "name": "县机关幼儿园黎安国际教育创新试验区分园",
+   "aliases": [
+    "试验区幼儿园",
+    "幼儿园（一期）",
+    "机关幼儿园试验区分园"
+   ],
+   "status": "built",
+   "type": "kindergarten",
+   "plot": "A-85",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "2025年秋季学期新增三所公办幼儿园招生公告（县机关幼儿园黎安试验区分园235名）",
+     "url": "http://lingshui.hainan.gov.cn/ywdt_57509/zwdt/bmdt_57702/jkj_58363/202608/t20260825_4134952_mo.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "A-85地块内公办幼儿园，用地2713㎡、建面1800㎡，2025年秋季开园，招235名。",
+   "interaction_hint": "A-85里的公办幼儿园，2025年秋开园。",
+   "notes": "官方未复述地块号；A-85地块号来自2020修规A-85（幼儿园）2713㎡。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-teacher-apartment",
+   "name": "教师公寓（A-85）",
+   "aliases": [
+    "单身教师公寓",
+    "教师公寓一期"
+   ],
+   "status": "unknown",
+   "type": "dormitory",
+   "plot": "A-85",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "试验区引进人才住房保障方案（教师公寓作为保障性租赁住房，2024-10-15）",
+     "url": "https://www.zmgrc.gov.cn/show-27648.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "A-85教师公寓，用地28914㎡、地上6.27万㎡、354车位，已作为保障性租赁住房供给。",
+   "interaction_hint": "A-85教师公寓，面向引进人才。",
+   "notes": "2022年在建、无竣工报道；2024年政策已将其作为保障性租赁住房，投用时间未公开。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-talent-community",
+   "name": "国际人才社区",
+   "aliases": [
+    "人才社区"
+   ],
+   "status": "under_construction",
+   "type": "dormitory",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "国际人才社区项目比选中选候选人公示（2026-08-05）",
+     "url": "https://hainan.jianyu360.cn/jybx/20260805_26080475353489.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "园区国际人才社区项目，2026-08定标，工期40天，属装修改造级工程。",
+   "interaction_hint": "国际人才社区，2026年在改造。",
+   "notes": "中标额44万元级、工期40天，量级为装修改造，非新建公寓。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-intl-talent-apartment",
+   "name": "国际人才公寓",
+   "aliases": [
+    "人才公寓"
+   ],
+   "status": "proposed",
+   "type": "dormitory",
+   "plot": "北侧配套服务区",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南陵水黎安国际教育创新试验区控制性详细规划（2020-04）",
+     "url": "https://lingshui.hainan.gov.cn/ywdt_57509/zwdt/202005/P020200506599978626997.docx",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "控规“北侧配套服务区（含国际人才公寓、创新创业和文化商业中心）”规划项目。",
+   "interaction_hint": "规划中的国际人才公寓。",
+   "notes": "查无单独立项与开竣工记录；实际供给为A-85教师公寓与县城梧桐人才公寓，勿混同。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-intl-exchange-center",
+   "name": "国际学术交流中心",
+   "aliases": [
+    "会议中心",
+    "学术交流中心"
+   ],
+   "status": "planned",
+   "type": "culture",
+   "plot": "A-82",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "A-82地块国际学术交流中心（B14），用地5.08万㎡、建面约4万㎡，含会议与客房。",
+   "interaction_hint": "规划中的国际学术交流中心。",
+   "notes": "修规列“已有概算地块”，未见开工/竣工公告。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-student-activity-center",
+   "name": "大学生活动中心",
+   "aliases": [
+    "学生活动中心"
+   ],
+   "status": "built",
+   "type": "culture",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "会堂、大学生活动中心、健体走廊竣工结算复核比选公告（2026-11-02）",
+     "url": "https://www.lvhuazhaobiao.com/news-d0f0943c3f8594b2b6a35c6520c35547/",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "大学生活动中心，用地5825㎡、建面7878㎡，含报告厅与活动室，已完成结算初审。",
+   "interaction_hint": "大学生活动中心。",
+   "notes": "结算公告用地5825㎡与修规A-34（10632㎡）不符，地块归属存疑，plot 置空。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-fitness-corridor",
+   "name": "健体走廊景观项目",
+   "aliases": [
+    "健体走廊"
+   ],
+   "status": "built",
+   "type": "sports",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "会堂、大学生活动中心、健体走廊竣工结算复核比选公告（2026-11-02）",
+     "url": "https://www.lvhuazhaobiao.com/news-d0f0943c3f8594b2b6a35c6520c35547/",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "滨海绿廊带景观工程，用地3.23万㎡，含8293㎡足球场、钢架桥、攀岩墙，2026-11竣工验收。",
+   "interaction_hint": "健体走廊，滨海跑步道与球场。",
+   "notes": "未公开地块号与几何边界，坐标待影像/图集拾取。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-flag-plaza",
+   "name": "入口广场旗阵",
+   "aliases": [
+    "旗阵广场",
+    "入口广场"
+   ],
+   "status": "built",
+   "type": "plaza",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "滨海公园景观、入口广场旗阵、（一期）环境综合整治项目初步设计及概算获批（2022-04-25）",
+     "url": "http://lingshui.hainan.gov.cn/xxgkzl/xingzhengshenpi/xxxgkml/202205/t20220504_3184485.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区北侧门户入口广场旗阵，用地6362㎡，2022年获批并施工招标。",
+   "interaction_hint": "园区北门入口广场，旗阵迎宾。",
+   "notes": "2022年概算获批、施工招标，未见竣工报道；按工程进度推定建成（低置信）。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-qizhen-square",
+   "name": "旗镇广场",
+   "aliases": [
+    "旗镇广场（待核）"
+   ],
+   "status": "unknown",
+   "type": "plaza",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "一期教育产业基础配套项目（设计）招标公告（2026-09-23，A-02-02地块）",
+     "url": "https://ggzy.hainan.gov.cn/ggzyjy/jyxx/003001/003001002/20260923/2c9a7082a0900e6401a0cd54bf446117.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区北侧门户一带的广场地名，2026年招标文本以“临近旗镇广场”作既有参照。",
+   "interaction_hint": "旗镇广场，北门附近。",
+   "notes": "零独立报道；与“入口广场旗阵项目”可能同物或相邻，未确证；OSM 无收录。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-main-gate",
+   "name": "园区主入口（北门）",
+   "aliases": [
+    "北门",
+    "主校门"
+   ],
+   "status": "unknown",
+   "type": "gate",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "一期教育产业基础配套项目（设计）招标公告（2026-09-23，A-02-02地块）",
+     "url": "https://ggzy.hainan.gov.cn/ggzyjy/jyxx/003001/003001002/20260923/2c9a7082a0900e6401a0cd54bf446117.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区北侧门户主入口，接尖岭大道方向，邻旗镇广场。",
+   "interaction_hint": "园区北门主入口。",
+   "notes": "“北侧门户”表述推定方位；门体无公开图件，坐标空。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-coastal-park",
+   "name": "滨海公园",
+   "aliases": [
+    "滨海公园景观项目",
+    "滨海步道"
+   ],
+   "status": "built",
+   "type": "other",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "滨海公园景观、入口广场旗阵、（一期）环境综合整治项目初步设计及概算获批（2022-04-25）",
+     "url": "http://lingshui.hainan.gov.cn/xxgkzl/xingzhengshenpi/xxxgkml/202205/t20220504_3184485.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区西侧滨海公园，用地21.8万㎡，含园路、水景、球场，2022年获批。",
+   "interaction_hint": "滨海公园步道，看海跑步。",
+   "notes": "沿黎安潟湖/新村港岸线；精确线位未公开。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-innovation-port",
+   "name": "黎安国际科创港",
+   "aliases": [
+    "科创港",
+    "试验区二期"
+   ],
+   "status": "under_construction",
+   "type": "other",
+   "plot": "二期",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "黎安国际科创港启动、26所高校签约（2025-12-30）",
+     "url": "https://jgdj.hainan.gov.cn/index/index/ninfo?nxuh=22222&&one_type_id=31",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "二期科创港，规划用地248.8公顷、总投资约300亿元，2025-12启动。",
+   "interaction_hint": "黎安国际科创港，二期产教融合区。",
+   "notes": "OSM 另有同名商业面（18.3961,110.0121，约9.4万㎡）位于一期西侧，与二期248.8ha范围不一致，可能为先导区/办公点。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-digital-nomad-island",
+   "name": "数字游民国际岛",
+   "aliases": [
+    "数字游民社区"
+   ],
+   "status": "built",
+   "type": "service",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "黎安国际科创港启动、26所高校签约（2025-12-30）",
+     "url": "https://jgdj.hainan.gov.cn/index/index/ninfo?nxuh=22222&&one_type_id=31",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "园区与海创汇、原乡映客共建的数字游民社区，入驻近百人。",
+   "interaction_hint": "数字游民国际岛，远程办公社区。",
+   "notes": "仅在报道中提及，未披露所在建筑与坐标。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-digital-lab",
+   "name": "黎安数字实验室",
+   "aliases": [
+    "海南黎安数字经济人才发展中心"
+   ],
+   "status": "built",
+   "type": "admin",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "园区数字实验室与数字经济人才发展中心，联动华为、软通动力等共建实训基地。",
+   "interaction_hint": "黎安数字实验室。",
+   "notes": "未披露具体楼栋，坐标空。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-fire-station",
+   "name": "消防站（A-86）",
+   "aliases": [
+    "消防站"
+   ],
+   "status": "unknown",
+   "type": "service",
+   "plot": "A-86",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "控规A-86消防站，用地4153㎡、地上2492㎡，无建成/启用报道。",
+   "interaction_hint": "A-86消防站。",
+   "notes": "列入启动区投资表但无任何公开报道，状态只能 unknown。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-bus-terminal",
+   "name": "公交首末站",
+   "aliases": [
+    "公交场站"
+   ],
+   "status": "planned",
+   "type": "service",
+   "plot": "A-87/A-30",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南陵水黎安国际教育创新试验区（一期）修建性详细规划（2020-08，同济大学建筑设计研究院）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202008/P020200826558021761460.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "规划两处对外公交首末站：A-87（启动区1797㎡）与A-30（教学北区3026㎡）。",
+   "interaction_hint": "规划中的公交首末站。",
+   "notes": "仅控规依据，无建成证据。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-sea-crossing",
+   "name": "黎安跨海通道及延长线",
+   "aliases": [
+    "黎安跨海通道",
+    "环岛旅游公路2.0陵水段"
+   ],
+   "status": "under_construction",
+   "type": "infrastructure",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "三亚日报：黎安跨海通道及延长线概算9.71亿元、2028年底完工（2026-08-17）",
+     "url": "https://epaper.sanyarb.com.cn/html/2026-08/17/content_38414_3745713.htm",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "description": "跨黎安港斜拉桥及延长线，概算9.71亿元，2026年省重大项目，预计2028年底完工。",
+   "interaction_hint": "在建的黎安跨海通道，连接海归小镇。",
+   "notes": "标尾接海归小镇黎安路1.7km；主体不在园区核心区，属周边重大基础设施。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-dorm-zone-45",
+   "name": "学生生活四区、五区",
+   "aliases": [
+    "宿舍四区五区"
+   ],
+   "status": "planned",
+   "type": "dormitory",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "已规划建设的第四、第五学生生活区，用于扩容住宿承载。",
+   "interaction_hint": "规划中的学生生活四区、五区。",
+   "notes": "仅“已规划建设”表述，无地块与坐标。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-phase2-zone",
+   "name": "试验区二期成片开发范围",
+   "aliases": [
+    "试验区二期",
+    "二期AB片区"
+   ],
+   "status": "planned",
+   "type": "plot",
+   "plot": "二期AB片区",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "陵水黎安国际教育创新试验区（二期）土地征收成片开发方案（2026-01）",
+     "url": "http://lingshui.hainan.gov.cn/xxgk_57512/0400/202601/P020260105390929142517.pdf",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "二期成片开发范围135.14公顷，位于一期东侧，规划居住、商业与教育科研混合用地。",
+   "interaction_hint": "试验区二期，一期东侧的扩展区。",
+   "notes": "方案称二期通过村道与一期相连；未给四至坐标，仅面积与示意图。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-zone-boundary",
+   "name": "黎安国际教育创新试验区（一期）园区边界",
+   "aliases": [
+    "园区边界"
+   ],
+   "status": "built",
+   "type": "plot",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": "OSM",
+   "coord_confidence": "medium",
+   "geometry": null,
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       110.019505,
+       18.406632
+      ],
+      [
+       110.018111,
+       18.4046
+      ],
+      [
+       110.015897,
+       18.40608
+      ],
+      [
+       110.012824,
+       18.403474
+      ],
+      [
+       110.011702,
+       18.399905
+      ],
+      [
+       110.008725,
+       18.397298
+      ],
+      [
+       110.005597,
+       18.395322
+      ],
+      [
+       110.00285,
+       18.394937
+      ],
+      [
+       110.001434,
+       18.393921
+      ],
+      [
+       110.002679,
+       18.392937
+      ],
+      [
+       110.004073,
+       18.391824
+      ],
+      [
+       110.005338,
+       18.391046
+      ],
+      [
+       110.006709,
+       18.390669
+      ],
+      [
+       110.00763,
+       18.390587
+      ],
+      [
+       110.008949,
+       18.390781
+      ],
+      [
+       110.009767,
+       18.391014
+      ],
+      [
+       110.010268,
+       18.391157
+      ],
+      [
+       110.011208,
+       18.391218
+      ],
+      [
+       110.012601,
+       18.391014
+      ],
+      [
+       110.0132,
+       18.391177
+      ],
+      [
+       110.016533,
+       18.393335
+      ],
+      [
+       110.016775,
+       18.39408
+      ],
+      [
+       110.017167,
+       18.395232
+      ],
+      [
+       110.017452,
+       18.395626
+      ],
+      [
+       110.017904,
+       18.395939
+      ],
+      [
+       110.018438,
+       18.396355
+      ],
+      [
+       110.018848,
+       18.396677
+      ],
+      [
+       110.019278,
+       18.397029
+      ],
+      [
+       110.01959,
+       18.397243
+      ],
+      [
+       110.020077,
+       18.397423
+      ],
+      [
+       110.020571,
+       18.397549
+      ],
+      [
+       110.021152,
+       18.397592
+      ],
+      [
+       110.021251,
+       18.397824
+      ],
+      [
+       110.019102,
+       18.399823
+      ],
+      [
+       110.021244,
+       18.402259
+      ],
+      [
+       110.022749,
+       18.404446
+      ],
+      [
+       110.019505,
+       18.406632
+      ]
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "title": "OpenStreetMap way 1125998151 黎安国际教育创新试验区",
+     "url": "https://www.openstreetmap.org/way/1125998151",
+     "accessed": "2026-12-04",
+     "type": "osm"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "OSM 标注的试验区一期面状边界，约1.76km²，覆盖启动区与滨海带。",
+   "interaction_hint": "园区边界范围。",
+   "notes": "bbox 110.001434,18.390587 ~ 110.022749,18.406632；与官方“规划面积12.72km²”不一致，OSM 仅覆盖一期核心区。"
+  },
+  {
+   "id": "lian-legal-ip-center",
+   "name": "涉外商事法务与知识产权教学实践中心",
+   "aliases": [
+    "涉外商事法务中心"
+   ],
+   "status": "under_construction",
+   "type": "academic",
+   "plot": "A-55",
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "涉外商事法务与知识产权教学实践中心项目招标公告",
+     "url": "https://ggzy.hainan.gov.cn/ggzy/ggzy/jgzbgg/310513.jhtml",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    }
+   ],
+   "description": "A-55地块分两期建设：一期西南侧22863㎡/51781㎡，二期东北侧22001㎡/48054㎡，在建。",
+   "interaction_hint": "涉外商事法务与知识产权教学实践中心，A-55地块。",
+   "notes": "A-55 在2020修规中为“体育馆、未来媒体中心”，功能已调整。",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "lian-inst-peking",
+   "name": "北京大学",
+   "aliases": [
+    "北大"
+   ],
+   "status": "proposed",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "北京大学与试验区签约/合作情况见备注，无独立建筑落位。",
+   "interaction_hint": "北京大学，试验区合作高校。",
+   "notes": "网络多称已签约，但官方发布会“中方11所”名单不含该校，未获一手确认。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-seu",
+   "name": "东南大学",
+   "aliases": [
+    "东大"
+   ],
+   "status": "proposed",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "东南大学与试验区签约/合作情况见备注，无独立建筑落位。",
+   "interaction_hint": "东南大学，试验区合作高校。",
+   "notes": "网络多称已签约，官方渠道零一手确认，未列入11所中方名单。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-cau",
+   "name": "中国农业大学",
+   "aliases": [
+    "中国农大",
+    "CAU"
+   ],
+   "status": "proposed",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "中国农业大学与试验区签约/合作情况见备注，无独立建筑落位。",
+   "interaction_hint": "中国农业大学，试验区合作高校。",
+   "notes": "网络多称已签约，官方渠道零一手确认。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-uibe",
+   "name": "对外经济贸易大学",
+   "aliases": [
+    "贸大",
+    "UIBE"
+   ],
+   "status": "proposed",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "对外经济贸易大学与试验区签约/合作情况见备注，无独立建筑落位。",
+   "interaction_hint": "对外经济贸易大学，试验区合作高校。",
+   "notes": "网络多称已签约，官方渠道零一手确认。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-tongji",
+   "name": "同济大学",
+   "aliases": [
+    "同济"
+   ],
+   "status": "proposed",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "同济大学与试验区签约/合作情况见备注，无独立建筑落位。",
+   "interaction_hint": "同济大学，试验区合作高校。",
+   "notes": "修规编制单位为同济大学建筑设计研究院；官方入驻名单未确认，属合作设计关系。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-nankai",
+   "name": "南开大学",
+   "aliases": [
+    "南开"
+   ],
+   "status": "proposed",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "南开大学与试验区签约/合作情况见备注，无独立建筑落位。",
+   "interaction_hint": "南开大学，试验区合作高校。",
+   "notes": "2021年列入签约16所；仅研究院层面，无独立楼或海南国际学院。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-sustech",
+   "name": "南方科技大学",
+   "aliases": [
+    "南科大",
+    "SUSTech"
+   ],
+   "status": "proposed",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "南方科技大学与试验区签约/合作情况见备注，无独立建筑落位。",
+   "interaction_hint": "南方科技大学，试验区合作高校。",
+   "notes": "2021年报道与美国莱斯大学推进合作办学，未检索到楼/学院落地。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-tju",
+   "name": "天津大学",
+   "aliases": [
+    "天大"
+   ],
+   "status": "built",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "天津大学在试验区参与中外合作办学/签约，无独立建筑落位信息。",
+   "interaction_hint": "天津大学，试验区合作高校。",
+   "notes": "2026-05揭牌，2026年首招信息管理与信息系统、供应链管理。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-cupl",
+   "name": "中国政法大学",
+   "aliases": [
+    "政法",
+    "CUPL"
+   ],
+   "status": "built",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "中国政法大学在试验区参与中外合作办学/签约，无独立建筑落位信息。",
+   "interaction_hint": "中国政法大学，试验区合作高校。",
+   "notes": "与渥太华大学合作，校址“滨海校区·博学大道”，2026首招。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-cugb",
+   "name": "中国地质大学（北京）",
+   "aliases": [
+    "地大北京",
+    "CUGB"
+   ],
+   "status": "built",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "中国地质大学（北京）在试验区参与中外合作办学/签约，无独立建筑落位信息。",
+   "interaction_hint": "中国地质大学（北京），试验区合作高校。",
+   "notes": "2025-03落地；A-20地质资源教学实践中心疑为其载体（推断）。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-nefu",
+   "name": "东北林业大学",
+   "aliases": [
+    "东北林大",
+    "NEFU"
+   ],
+   "status": "built",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "东北林业大学在试验区参与中外合作办学/签约，无独立建筑落位信息。",
+   "interaction_hint": "东北林业大学，试验区合作高校。",
+   "notes": "新增悉林学院（与悉尼科技大学）、海南奥林学院（与奥克兰大学）。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-xjtu",
+   "name": "西安交通大学",
+   "aliases": [
+    "西交大",
+    "XJTU"
+   ],
+   "status": "built",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "西安交通大学在试验区参与中外合作办学/签约，无独立建筑落位信息。",
+   "interaction_hint": "西安交通大学，试验区合作高校。",
+   "notes": "海南校区2026年首招160人，与UBC、兰卡斯特合作。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-coventry",
+   "name": "英国考文垂大学",
+   "aliases": [
+    "Coventry"
+   ],
+   "status": "built",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "英国考文垂大学在试验区参与中外合作办学/签约，无独立建筑落位信息。",
+   "interaction_hint": "英国考文垂大学，试验区合作高校。",
+   "notes": "与中传合办中国传媒大学考文垂学院（2022-04批准）。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-alberta",
+   "name": "加拿大阿尔伯塔大学",
+   "aliases": [
+    "Alberta"
+   ],
+   "status": "built",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "加拿大阿尔伯塔大学在试验区参与中外合作办学/签约，无独立建筑落位信息。",
+   "interaction_hint": "加拿大阿尔伯塔大学，试验区合作高校。",
+   "notes": "与北体大合办阿尔伯塔国际休闲体育与旅游学院。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-bielefeld",
+   "name": "德国比勒费尔德应用科学大学",
+   "aliases": [
+    "HSBI",
+    "比勒费尔德"
+   ],
+   "status": "built",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "德国比勒费尔德应用科学大学在试验区参与中外合作办学/签约，无独立建筑落位信息。",
+   "interaction_hint": "德国比勒费尔德应用科学大学，试验区合作高校。",
+   "notes": "境外合作高校，已在园区开学。 坐标为 null，避免编造。"
+  },
+  {
+   "id": "lian-inst-glasgow",
+   "name": "英国格拉斯哥大学",
+   "aliases": [
+    "Glasgow"
+   ],
+   "status": "built",
+   "type": "institution",
+   "plot": null,
+   "lon": null,
+   "lat": null,
+   "coord_source": null,
+   "coord_confidence": null,
+   "geometry": null,
+   "footprint": null,
+   "sources": [
+    {
+     "title": "海南省新闻办发布会：试验区已入驻中外高校30所、19个项目投用（2026-06-13）",
+     "url": "https://hnxwfbt.hinews.cn/xinwen/show-2960.html",
+     "accessed": "2026-12-04",
+     "type": "gov"
+    },
+    {
+     "title": "中国教育报：已签约引进16所高校（2021-06-04）",
+     "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202106/t20210604_594894.html",
+     "accessed": "2026-12-04",
+     "type": "news"
+    }
+   ],
+   "last_verified": "2026-12-04",
+   "description": "英国格拉斯哥大学在试验区参与中外合作办学/签约，无独立建筑落位信息。",
+   "interaction_hint": "英国格拉斯哥大学，试验区合作高校。",
+   "notes": "与电子科大合办格拉斯哥海南学院。 坐标为 null，避免编造。"
+  }
+ ]
+}

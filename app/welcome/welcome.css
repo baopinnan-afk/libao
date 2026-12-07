@@ -1,0 +1,28 @@
+.welcome { max-width: 1140px; padding-block: clamp(24px, 6vw, 76px); }
+.welcome-entry { display: grid; grid-template-columns: 1.15fr 1fr; overflow: hidden; border: 1px solid #cbded4; border-radius: 24px; background: #fff; }
+.welcome-art { min-height: 400px; background: #d9e8d8 url('/assets/libao/map/map_final.webp') center / cover no-repeat; }
+.welcome-entry-body { padding: clamp(24px, 5vw, 52px); }
+.welcome h1 { font-size: clamp(34px, 5vw, 54px); }
+.welcome h2 { margin-top: 0; font-size: 22px; }
+.welcome-kicker, .welcome-top span { color: #285e4d; font-weight: 700; }
+.welcome-intro { color: #355950; }
+.welcome form .button { margin-top: 16px; }
+.welcome-meta { color: #48645b; font-size: 14px; }
+.welcome-error { color: #a12a29; }
+.welcome-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.welcome-top button { padding: 9px 14px; border: 1px solid #adc8b9; border-radius: 8px; color: inherit; background: #fff; cursor: pointer; font: inherit; }
+.welcome-guide { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-block: 20px; }
+.welcome-panel, .welcome-tutorial { padding: clamp(18px, 3vw, 28px); border: 1px solid #cbded4; border-radius: 16px; background: #fff; }
+.welcome-next { background: #e4f2e9; }
+.welcome select { display: block; width: 100%; margin-top: 7px; padding: 11px; border: 1px solid #adc8b9; border-radius: 8px; background: #fff; color: inherit; font: inherit; }
+.welcome-check { display: flex; align-items: center; gap: 9px; }
+.welcome-check input { width: 20px; height: 20px; margin: 0; accent-color: #1d5747; }
+.welcome-note { padding: 12px 16px; border-left: 3px solid #a0782c; background: #fff4dc; }
+.welcome-tutorial ol { padding-left: 1.4rem; }
+.welcome-tutorial li { line-height: 1.7; margin-bottom: 10px; }
+.welcome-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.welcome a { text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 720px) {
+  .welcome-entry, .welcome-guide { grid-template-columns: minmax(0, 1fr); }
+  .welcome-art { min-height: 180px; }
+}
